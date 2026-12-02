@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T02:26:30.327Z",
+  "generatedAt": "2026-12-02T10:57:45.797Z",
   "source": "GitHub public repository API + curated founder profile metadata",
   "projects": [
     {
@@ -26,6 +26,19 @@
       "language": "TypeScript",
       "stars": 0,
       "updatedAt": "2026-11-02T00:29:30Z",
+      "archived": false,
+      "scope": "personal"
+    },
+    {
+      "name": "SLASH",
+      "fullName": "1nsharma/SLASH",
+      "url": "https://github.com/1nsharma/SLASH",
+      "category": "engineering",
+      "featured": false,
+      "description": "Turn URLs, Repositories & Digital Systems into One Unified Intelligence Graph.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updatedAt": "2026-12-01T19:43:06Z",
       "archived": false,
       "scope": "personal"
     },
@@ -56,17 +69,69 @@
       "scope": "personal"
     },
     {
-      "name": "SLASH",
-      "fullName": "1nsharma/SLASH",
-      "url": "https://github.com/1nsharma/SLASH",
+      "name": "devdaemon",
+      "fullName": "1nsharma-labs/devdaemon",
+      "url": "https://github.com/1nsharma-labs/devdaemon",
       "category": "engineering",
       "featured": false,
-      "description": "Turn URLs, Repositories & Digital Systems into One Unified Intelligence Graph.",
-      "language": "TypeScript",
+      "description": "The Open-Source Autonomous Terminal Error Interceptor & Workspace Self-Healing Daemon (MCP Native)",
+      "language": "JavaScript",
       "stars": 1,
-      "updatedAt": "2026-11-22T21:37:41Z",
+      "updatedAt": "2026-12-01T19:18:49Z",
       "archived": false,
-      "scope": "personal"
+      "scope": "organization"
+    },
+    {
+      "name": "droidarmor",
+      "fullName": "1nsharma-labs/droidarmor",
+      "url": "https://github.com/1nsharma-labs/droidarmor",
+      "category": "engineering",
+      "featured": false,
+      "description": "The Open-Source Autonomous AI Mobile Agent & Fast ADB Automation CLI for Android (MCP Native)",
+      "language": "JavaScript",
+      "stars": 1,
+      "updatedAt": "2026-12-01T19:16:38Z",
+      "archived": false,
+      "scope": "organization"
+    },
+    {
+      "name": "omnimcp",
+      "fullName": "1nsharma-labs/omnimcp",
+      "url": "https://github.com/1nsharma-labs/omnimcp",
+      "category": "engineering",
+      "featured": false,
+      "description": "The Universal Model Context Protocol (MCP) Hub & Autonomous Agent Workspace for Desktop, Mobile & CLI",
+      "language": "JavaScript",
+      "stars": 1,
+      "updatedAt": "2026-12-01T19:14:07Z",
+      "archived": false,
+      "scope": "organization"
+    },
+    {
+      "name": "promptarmor",
+      "fullName": "1nsharma-labs/promptarmor",
+      "url": "https://github.com/1nsharma-labs/promptarmor",
+      "category": "engineering",
+      "featured": false,
+      "description": "The Open-Source Prompt Injection, Jailbreak & LLM Guardrail Firewall (Sub-2ms Latency)",
+      "language": "JavaScript",
+      "stars": 1,
+      "updatedAt": "2026-12-01T19:11:48Z",
+      "archived": false,
+      "scope": "organization"
+    },
+    {
+      "name": "tokenarmor",
+      "fullName": "1nsharma-labs/tokenarmor",
+      "url": "https://github.com/1nsharma-labs/tokenarmor",
+      "category": "engineering",
+      "featured": false,
+      "description": "TokenArmor — Open-source AI Gateway and Token FinOps Firewall for OpenAI, Anthropic, and Gemini",
+      "language": "JavaScript",
+      "stars": 1,
+      "updatedAt": "2026-12-01T19:09:53Z",
+      "archived": false,
+      "scope": "organization"
     },
     {
       "name": "algoyoutube-os",
@@ -91,19 +156,6 @@
       "language": "JavaScript",
       "stars": 1,
       "updatedAt": "2026-11-22T21:37:40Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "droidarmor",
-      "fullName": "1nsharma-labs/droidarmor",
-      "url": "https://github.com/1nsharma-labs/droidarmor",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Open-Source Autonomous AI Mobile Agent & Fast ADB Automation CLI for Android (MCP Native)",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:39Z",
       "archived": false,
       "scope": "organization"
     },
@@ -156,32 +208,6 @@
       "language": "JavaScript",
       "stars": 1,
       "updatedAt": "2026-11-22T21:37:37Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "promptarmor",
-      "fullName": "1nsharma-labs/promptarmor",
-      "url": "https://github.com/1nsharma-labs/promptarmor",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Open-Source Prompt Injection, Jailbreak & LLM Guardrail Firewall (Sub-2ms Latency)",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:36Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "tokenarmor",
-      "fullName": "1nsharma-labs/tokenarmor",
-      "url": "https://github.com/1nsharma-labs/tokenarmor",
-      "category": "engineering",
-      "featured": false,
-      "description": "TokenArmor — Open-source AI Gateway and Token FinOps Firewall for OpenAI, Anthropic, and Gemini",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:35Z",
       "archived": false,
       "scope": "organization"
     },
@@ -251,19 +277,6 @@
       "scope": "organization"
     },
     {
-      "name": "slashgraph",
-      "fullName": "1nsharma-labs/slashgraph",
-      "url": "https://github.com/1nsharma-labs/slashgraph",
-      "category": "engineering",
-      "featured": false,
-      "description": "Universal Codebase & System Architecture Intelligence Graph for AI Agents (Powered by Urlmind & SLASH)",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:29Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
       "name": "hivemesh",
       "fullName": "1nsharma-labs/hivemesh",
       "url": "https://github.com/1nsharma-labs/hivemesh",
@@ -277,28 +290,15 @@
       "scope": "organization"
     },
     {
-      "name": "devdaemon",
-      "fullName": "1nsharma-labs/devdaemon",
-      "url": "https://github.com/1nsharma-labs/devdaemon",
+      "name": "slashgraph",
+      "fullName": "1nsharma-labs/slashgraph",
+      "url": "https://github.com/1nsharma-labs/slashgraph",
       "category": "engineering",
       "featured": false,
-      "description": "The Open-Source Autonomous Terminal Error Interceptor & Workspace Self-Healing Daemon (MCP Native)",
+      "description": "Universal Codebase & System Architecture Intelligence Graph for AI Agents (Powered by Urlmind & SLASH)",
       "language": "JavaScript",
       "stars": 1,
-      "updatedAt": "2026-11-22T21:37:28Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "omnimcp",
-      "fullName": "1nsharma-labs/omnimcp",
-      "url": "https://github.com/1nsharma-labs/omnimcp",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Universal Model Context Protocol (MCP) Hub & Autonomous Agent Workspace for Desktop, Mobile & CLI",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:27Z",
+      "updatedAt": "2026-11-22T21:37:29Z",
       "archived": false,
       "scope": "organization"
     },
@@ -329,6 +329,32 @@
       "scope": "organization"
     },
     {
+      "name": "hiresaathi",
+      "fullName": "1nsharma/hiresaathi",
+      "url": "https://github.com/1nsharma/hiresaathi",
+      "category": "engineering",
+      "featured": false,
+      "description": "HireSaathi - AI-powered hiring platform for Indian job market | Smart talent matching",
+      "language": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-12-01T20:18:41Z",
+      "archived": false,
+      "scope": "personal"
+    },
+    {
+      "name": "mcp-forge",
+      "fullName": "1nsharma/mcp-forge",
+      "url": "https://github.com/1nsharma/mcp-forge",
+      "category": "engineering",
+      "featured": false,
+      "description": "Zero-bloat CLI that converts any OpenAPI 3.0/3.1 spec into a runnable TypeScript MCP server with stdio transport and Zod validation.",
+      "language": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-12-01T18:59:33Z",
+      "archived": false,
+      "scope": "personal"
+    },
+    {
       "name": "Urlmind",
       "fullName": "1nsharma/Urlmind",
       "url": "https://github.com/1nsharma/Urlmind",
@@ -351,19 +377,6 @@
       "language": "HTML",
       "stars": 0,
       "updatedAt": "2026-11-02T17:30:54Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "hiresaathi",
-      "fullName": "1nsharma/hiresaathi",
-      "url": "https://github.com/1nsharma/hiresaathi",
-      "category": "engineering",
-      "featured": false,
-      "description": "HireSaathi - AI-powered hiring platform for Indian job market | Smart talent matching",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-11-02T15:59:24Z",
       "archived": false,
       "scope": "personal"
     },
@@ -498,6 +511,19 @@
       "scope": "personal"
     },
     {
+      "name": "secretarmor",
+      "fullName": "1nsharma-labs/secretarmor",
+      "url": "https://github.com/1nsharma-labs/secretarmor",
+      "category": "engineering",
+      "featured": false,
+      "description": "The Open-Source Zero-Trust Secret Sprawl & API Key Leak Prevention Firewall",
+      "language": "JavaScript",
+      "stars": 0,
+      "updatedAt": "2026-12-01T19:21:06Z",
+      "archived": false,
+      "scope": "organization"
+    },
+    {
       "name": "creator-os",
       "fullName": "1nsharma-labs/creator-os",
       "url": "https://github.com/1nsharma-labs/creator-os",
@@ -546,19 +572,6 @@
       "language": "JavaScript",
       "stars": 0,
       "updatedAt": "2026-11-15T18:54:52Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "secretarmor",
-      "fullName": "1nsharma-labs/secretarmor",
-      "url": "https://github.com/1nsharma-labs/secretarmor",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Open-Source Zero-Trust Secret Sprawl & API Key Leak Prevention Firewall",
-      "language": "JavaScript",
-      "stars": 0,
-      "updatedAt": "2026-11-15T17:58:26Z",
       "archived": false,
       "scope": "organization"
     },
