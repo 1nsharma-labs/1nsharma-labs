@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:36:31.568Z",
+  "generatedAt": "2026-12-10T03:15:00.979Z",
   "source": "GitHub public repository API + curated founder profile metadata",
   "projects": [
-    {
-      "name": "Sentinel Protocol",
-      "fullName": "1nsharma/sentinel-protocol",
-      "url": "https://github.com/1nsharma/sentinel-protocol",
-      "category": "research",
-      "featured": true,
-      "description": "Experimental research prototype exploring digital provenance, media integrity, entropy-based signals, and cryptographic signing.",
-      "language": "JavaScript",
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:28:00Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "SolarHub",
-      "fullName": "1nsharma/solar-hub",
-      "url": "https://github.com/1nsharma/solar-hub",
-      "category": "engineering",
-      "featured": true,
-      "description": "Solar marketplace and service-network platform with web admin, mobile, backend, shared packages, and automated tests.",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-11-02T00:29:30Z",
-      "archived": false,
-      "scope": "personal"
-    },
     {
       "name": "1nsharma",
       "fullName": "1nsharma/1nsharma",
@@ -43,19 +17,6 @@
       "scope": "personal"
     },
     {
-      "name": "SLASH",
-      "fullName": "1nsharma/SLASH",
-      "url": "https://github.com/1nsharma/SLASH",
-      "category": "engineering",
-      "featured": false,
-      "description": "Turn URLs, Repositories & Digital Systems into One Unified Intelligence Graph.",
-      "language": "TypeScript",
-      "stars": 1,
-      "updatedAt": "2026-12-07T02:27:25Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
       "name": "royal-d2c-engine",
       "fullName": "1nsharma/royal-d2c-engine",
       "url": "https://github.com/1nsharma/royal-d2c-engine",
@@ -63,6 +24,19 @@
       "featured": false,
       "description": "Public repository — description not provided.",
       "language": "JavaScript",
+      "stars": 1,
+      "updatedAt": "2026-12-07T02:27:25Z",
+      "archived": false,
+      "scope": "personal"
+    },
+    {
+      "name": "SLASH",
+      "fullName": "1nsharma/SLASH",
+      "url": "https://github.com/1nsharma/SLASH",
+      "category": "engineering",
+      "featured": false,
+      "description": "Turn URLs, Repositories & Digital Systems into One Unified Intelligence Graph.",
+      "language": "TypeScript",
       "stars": 1,
       "updatedAt": "2026-12-07T02:27:25Z",
       "archived": false,
@@ -147,19 +121,6 @@
       "scope": "organization"
     },
     {
-      "name": "algoyoutube-os",
-      "fullName": "1nsharma-labs/algoyoutube-os",
-      "url": "https://github.com/1nsharma-labs/algoyoutube-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "AlgoYouTube OS - Open-source AI content intelligence platform for YouTube creators",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:41Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
       "name": "browser-os",
       "fullName": "1nsharma-labs/browser-os",
       "url": "https://github.com/1nsharma-labs/browser-os",
@@ -199,19 +160,6 @@
       "scope": "organization"
     },
     {
-      "name": "driftarmor",
-      "fullName": "1nsharma-labs/driftarmor",
-      "url": "https://github.com/1nsharma-labs/driftarmor",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Open-Source Terraform Drift Detector & Cloud Cost Firewall",
-      "language": "JavaScript",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:37Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
       "name": "compliguard",
       "fullName": "1nsharma-labs/compliguard",
       "url": "https://github.com/1nsharma-labs/compliguard",
@@ -225,54 +173,15 @@
       "scope": "organization"
     },
     {
-      "name": "1nsharma-os",
-      "fullName": "1nsharma-labs/1nsharma-os",
-      "url": "https://github.com/1nsharma-labs/1nsharma-os",
+      "name": "driftarmor",
+      "fullName": "1nsharma-labs/driftarmor",
+      "url": "https://github.com/1nsharma-labs/driftarmor",
       "category": "engineering",
       "featured": false,
-      "description": "Universal Topic-to-App & Interactive Skill Engine — Compiles any subject into interactive web simulators (.io) and mobile APKs",
-      "language": "HTML",
+      "description": "The Open-Source Terraform Drift Detector & Cloud Cost Firewall",
+      "language": "JavaScript",
       "stars": 1,
-      "updatedAt": "2026-11-22T21:37:34Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "restaurant-os",
-      "fullName": "1nsharma-labs/restaurant-os",
-      "url": "https://github.com/1nsharma-labs/restaurant-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "Open-Source Restaurant, Cafe & Cloud Kitchen Operating System — Zero-Commission QR Menu, KDS & Direct UPI Settlement",
-      "language": "HTML",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:33Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "agency-os",
-      "fullName": "1nsharma-labs/agency-os",
-      "url": "https://github.com/1nsharma-labs/agency-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Open-Source Agency, Dev Shop & Freelancer Operating System — Client Onboarding, Scope Proposals, Milestone Kanban & 18% GST Invoicing with Direct UPI Settlement",
-      "language": "HTML",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:33Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "singularity-os",
-      "fullName": "1nsharma-labs/singularity-os",
-      "url": "https://github.com/1nsharma-labs/singularity-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Autonomous Super-Intelligent Operating System (Year 2046 MAX Spec) — 64-Node Council, 64-Qubit Photonic Register & Post-Quantum Lattice Security",
-      "language": "HTML",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:31Z",
+      "updatedAt": "2026-11-22T21:37:37Z",
       "archived": false,
       "scope": "organization"
     },
@@ -316,19 +225,6 @@
       "scope": "organization"
     },
     {
-      "name": "amix",
-      "fullName": "1nsharma-labs/amix",
-      "url": "https://github.com/1nsharma-labs/amix",
-      "category": "engineering",
-      "featured": false,
-      "description": "Sovereign Indian AI Architecture & 12-Agent Fleet Engine from AI to Super Intelligence (SI)",
-      "language": "HTML",
-      "stars": 1,
-      "updatedAt": "2026-11-22T21:37:26Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
       "name": "kubeprune",
       "fullName": "1nsharma-labs/kubeprune",
       "url": "https://github.com/1nsharma-labs/kubeprune",
@@ -340,45 +236,6 @@
       "updatedAt": "2026-11-15T18:07:55Z",
       "archived": false,
       "scope": "organization"
-    },
-    {
-      "name": "Daily-Code-Lab",
-      "fullName": "1nsharma/Daily-Code-Lab",
-      "url": "https://github.com/1nsharma/Daily-Code-Lab",
-      "category": "engineering",
-      "featured": false,
-      "description": "Daily Code Lab - Coding challenges, experiments, and learning projects",
-      "language": null,
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:28:11Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "Re-Cycle-ChainSYS",
-      "fullName": "1nsharma/Re-Cycle-ChainSYS",
-      "url": "https://github.com/1nsharma/Re-Cycle-ChainSYS",
-      "category": "engineering",
-      "featured": false,
-      "description": "Re-Cycle Chain - Blockchain-based recycling reward system for sustainable waste management",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:28:11Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "Hive",
-      "fullName": "1nsharma/Hive",
-      "url": "https://github.com/1nsharma/Hive",
-      "category": "engineering",
-      "featured": false,
-      "description": "Hive - Collaborative AI workspace platform with multi-agent coordination",
-      "language": "HTML",
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:28:00Z",
-      "archived": false,
-      "scope": "personal"
     },
     {
       "name": "mowgali",
@@ -407,19 +264,6 @@
       "scope": "personal"
     },
     {
-      "name": "Power-BI-AI-Guru",
-      "fullName": "1nsharma/Power-BI-AI-Guru",
-      "url": "https://github.com/1nsharma/Power-BI-AI-Guru",
-      "category": "engineering",
-      "featured": false,
-      "description": "Its Help to Explain Data",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:27:37Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
       "name": "Amit-Sharma-port",
       "fullName": "1nsharma/Amit-Sharma-port",
       "url": "https://github.com/1nsharma/Amit-Sharma-port",
@@ -443,19 +287,6 @@
       "stars": 0,
       "updatedAt": "2026-12-07T02:27:36Z",
       "archived": true,
-      "scope": "personal"
-    },
-    {
-      "name": "Gallaryai",
-      "fullName": "1nsharma/Gallaryai",
-      "url": "https://github.com/1nsharma/Gallaryai",
-      "category": "engineering",
-      "featured": false,
-      "description": "its ai tool they genreate given input image",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:27:36Z",
-      "archived": false,
       "scope": "personal"
     },
     {
@@ -498,30 +329,17 @@
       "scope": "personal"
     },
     {
-      "name": "theyearsofmodi",
-      "fullName": "1nsharma/theyearsofmodi",
-      "url": "https://github.com/1nsharma/theyearsofmodi",
+      "name": "repostitch",
+      "fullName": "1nsharma-labs/repostitch",
+      "url": "https://github.com/1nsharma-labs/repostitch",
       "category": "engineering",
       "featured": false,
-      "description": "The Years of Modi - Interactive documentary timeline of PM Narendra Modis governance & achievements",
-      "language": "JavaScript",
-      "stars": 0,
-      "updatedAt": "2026-11-02T00:29:52Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "solar_wallet",
-      "fullName": "1nsharma/solar_wallet",
-      "url": "https://github.com/1nsharma/solar_wallet",
-      "category": "engineering",
-      "featured": false,
-      "description": "Solar Wallet - Digital wallet for solar energy credits, subsidies, and P2P energy trading",
+      "description": "Stitch multiple open-source GitHub repos into one live, playable frontend (Landing Page, Dashboard & Mobile App) directly in your browser using WebContainers.",
       "language": "TypeScript",
       "stars": 0,
-      "updatedAt": "2026-11-02T00:29:44Z",
+      "updatedAt": "2026-12-09T19:32:35Z",
       "archived": false,
-      "scope": "personal"
+      "scope": "organization"
     },
     {
       "name": "secretarmor",
@@ -533,45 +351,6 @@
       "language": "JavaScript",
       "stars": 0,
       "updatedAt": "2026-12-01T19:21:06Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "creator-os",
-      "fullName": "1nsharma-labs/creator-os",
-      "url": "https://github.com/1nsharma-labs/creator-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "100B Content Pattern Vector Index & Neural Video Intelligence Engine (Year 2046 MAX Spec)",
-      "language": "JavaScript",
-      "stars": 0,
-      "updatedAt": "2026-11-15T20:41:40Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "course-os",
-      "fullName": "1nsharma-labs/course-os",
-      "url": "https://github.com/1nsharma-labs/course-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "The Open-Source Interactive Learning & Course Engine — In-browser code labs, invariant testing, and verifiable digital certificates",
-      "language": "HTML",
-      "stars": 0,
-      "updatedAt": "2026-11-15T20:28:15Z",
-      "archived": false,
-      "scope": "organization"
-    },
-    {
-      "name": "polyglot-os",
-      "fullName": "1nsharma-labs/polyglot-os",
-      "url": "https://github.com/1nsharma-labs/polyglot-os",
-      "category": "engineering",
-      "featured": false,
-      "description": "Universal Programming Languages Matrix & Syntax Transpiler — Compare paradigms, execution targets, memory models & zero-token syntax patterns",
-      "language": "HTML",
-      "stars": 0,
-      "updatedAt": "2026-11-15T20:25:49Z",
       "archived": false,
       "scope": "organization"
     },
