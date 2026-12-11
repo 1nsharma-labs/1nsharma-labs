@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:15:00.979Z",
+  "generatedAt": "2026-12-11T05:56:46.345Z",
   "source": "GitHub public repository API + curated founder profile metadata",
   "projects": [
     {
@@ -11,19 +11,6 @@
       "featured": false,
       "description": "My GitHub Profile Bio",
       "language": null,
-      "stars": 1,
-      "updatedAt": "2026-12-07T02:27:25Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "royal-d2c-engine",
-      "fullName": "1nsharma/royal-d2c-engine",
-      "url": "https://github.com/1nsharma/royal-d2c-engine",
-      "category": "engineering",
-      "featured": false,
-      "description": "Public repository — description not provided.",
-      "language": "JavaScript",
       "stars": 1,
       "updatedAt": "2026-12-07T02:27:25Z",
       "archived": false,
@@ -290,19 +277,6 @@
       "scope": "personal"
     },
     {
-      "name": "Urlmind",
-      "fullName": "1nsharma/Urlmind",
-      "url": "https://github.com/1nsharma/Urlmind",
-      "category": "engineering",
-      "featured": false,
-      "description": "Understand anything on the internet from a single URL",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-12-07T02:27:25Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
       "name": "mcp-forge",
       "fullName": "1nsharma/mcp-forge",
       "url": "https://github.com/1nsharma/mcp-forge",
@@ -312,19 +286,6 @@
       "language": "TypeScript",
       "stars": 0,
       "updatedAt": "2026-12-07T02:27:25Z",
-      "archived": false,
-      "scope": "personal"
-    },
-    {
-      "name": "hiresaathi",
-      "fullName": "1nsharma/hiresaathi",
-      "url": "https://github.com/1nsharma/hiresaathi",
-      "category": "engineering",
-      "featured": false,
-      "description": "HireSaathi - AI-powered hiring platform for Indian job market | Smart talent matching",
-      "language": "TypeScript",
-      "stars": 0,
-      "updatedAt": "2026-12-01T20:18:41Z",
       "archived": false,
       "scope": "personal"
     },
