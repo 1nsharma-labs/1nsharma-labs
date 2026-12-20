@@ -1,51 +1,186 @@
-(() => {
-  const zones = {
-    ai: { index:"01", kicker:"BUILD / AI SYSTEMS", title:"Intelligence with boundaries.", description:"Designing AI-native workflows where automation stays useful, observable, and accountable.", href:"#projects", label:"Explore projects" },
-    labs: { index:"02", kicker:"EXPERIMENT / ENGINEERING LABS", title:"Make the system understandable.", description:"Software engineering, developer tooling, open-source experiments, and the infrastructure behind reliable products.", href:"https://github.com/1nsharma?tab=repositories", label:"Browse repositories" },
-    products: { index:"03", kicker:"SHIP / PRODUCT WORLD", title:"Solve real operational problems.", description:"Products and prototypes across retail, solar, local-business workflows, and digital identity.", href:"#projects", label:"View selected work" },
-    research: { index:"04", kicker:"DISCOVER / RESEARCH OUTPOST", title:"Explore beyond the interface.", description:"Research interests include AI alignment, explainability, cybersecurity, provenance, and emerging computing systems.", href:"https://github.com/1nsharma-labs", label:"Visit labs" }
-  };
-  const zoneButtons = [...document.querySelectorAll(".zone")];
-  const player = document.querySelector(".player");
-  let current = "ai";
-  let activeFilter = "all";
-  const positions = { ai:"18%", labs:"43%", products:"78%", research:"62%" };
-  function selectZone(key) {
-    const data = zones[key];
-    if (!data) return;
-    current = key;
-    zoneButtons.forEach((button) => {
-      const active = button.dataset.zone === key;
-      button.classList.toggle("active", active);
-      button.setAttribute("aria-pressed", String(active));
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const zones = {
+  ai: {
+    index: "01",
+    kicker: "GUARD / AI SECURITY",
+    title: "Deterministic guardrails at sub-2ms.",
+    description:
+      "PromptArmor, SecretArmor, and TokenArmor protect LLM pipelines from prompt injections, secret leaks, and runaway spend.",
+    href: "https://1nsharma-labs.github.io/promptarmor/",
+    label: "Launch PromptArmor",
+  },
+  labs: {
+    index: "02",
+    kicker: "AUTOMATE / MCP & AGENTS",
+    title: "Make every codebase & device agent-ready.",
+    description:
+      "DroidArmor, OmniMCP, SlashGraph, HiveMesh, and DevDaemon give coding agents AST maps, ADB mobile control, and self-healing shells.",
+    href: "https://1nsharma-labs.github.io/droidarmor/",
+    label: "Launch DroidArmor",
+  },
+  products: {
+    index: "03",
+    kicker: "SHIP / BHARAT SYSTEMS",
+    title: "Zero-bloat software for Indian SMBs.",
+    description:
+      "DukaanMitra (MitraOS), SLASH, and RepoStitch connect WhatsApp-first retail operations with modular open-source stacks.",
+    href: "https://dukaanmitra-ai.github.io/Dukaanmitra.in/",
+    label: "Open DukaanMitra",
+  },
+  research: {
+    index: "04",
+    kicker: "OPTIMIZE / CLOUD FINOPS",
+    title: "Kill zombie cloud & GPU waste automatically.",
+    description:
+      "CloudPrune, KubePrune, DriftArmor, CompliGuard, and VramArmor cut AWS, GCP, Kubernetes, and local VRAM overhead.",
+    href: "https://1nsharma-labs.github.io/tokenarmor/",
+    label: "Launch TokenArmor",
+  },
+};
+
+const zoneButtons = [...document.querySelectorAll(".zone")];
+const player = document.querySelector(".player");
+let currentZone = "ai";
+let activeFilter = "all";
+let searchQuery = "";
+let allProjects = [];
+let vectorSearchReady = false;
+let embedder = null;
+let projectEmbeddings = [];
+const positions = { ai: "18%", labs: "43%", products: "78%", research: "62%" };
+
+function selectZone(key) {
+  const data = zones[key];
+  if (!data) return;
+  currentZone = key;
+  zoneButtons.forEach((button) => {
+    const active = button.dataset.zone === key;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  document.getElementById("zone-index").textContent = data.index;
+  document.getElementById("zone-kicker").textContent = data.kicker;
+  document.getElementById("zone-title").textContent = data.title;
+  document.getElementById("zone-description").textContent = data.description;
+  const link = document.getElementById("zone-link");
+  link.href = data.href;
+  link.target = data.href.startsWith("http") ? "_blank" : "_self";
+  link.rel = data.href.startsWith("http") ? "noreferrer" : "";
+  link.textContent = data.label + " ↗";
+
+  if (window.anime && !reducedMotion) {
+    window.anime({
+      targets: player,
+      left: positions[key],
+      translateY: [0, -14, 0],
+      duration: 420,
+      easing: "easeOutQuad",
     });
-    document.getElementById("zone-index").textContent = data.index;
-    document.getElementById("zone-kicker").textContent = data.kicker;
-    document.getElementById("zone-title").textContent = data.title;
-    document.getElementById("zone-description").textContent = data.description;
-    const link = document.getElementById("zone-link");
-    link.href = data.href;
-    link.textContent = data.label + " ↗";
+  } else {
     player.style.left = positions[key];
   }
-  zoneButtons.forEach((button) => button.addEventListener("click", () => selectZone(button.dataset.zone)));
-  document.addEventListener("keydown", (event) => {
-    const target = event.target;
-    if (target && ["INPUT","TEXTAREA","SELECT"].includes(target.tagName)) return;
-    if (!["ArrowLeft","ArrowRight","a","d","A","D"].includes(event.key)) return;
-    const order = ["ai","labs","products","research"];
-    const index = order.indexOf(current);
-    const next = event.key === "ArrowLeft" || event.key.toLowerCase() === "a" ? (index + order.length - 1) % order.length : (index + 1) % order.length;
-    event.preventDefault();
-    selectZone(order[next]);
+}
+
+zoneButtons.forEach((button) =>
+  button.addEventListener("click", () => selectZone(button.dataset.zone)),
+);
+
+document.addEventListener("keydown", (event) => {
+  const target = event.target;
+  if (target && ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName)) return;
+  if (!["ArrowLeft", "ArrowRight", "a", "d", "A", "D"].includes(event.key)) return;
+  const order = ["ai", "labs", "products", "research"];
+  const index = order.indexOf(currentZone);
+  const next =
+    event.key === "ArrowLeft" || event.key.toLowerCase() === "a"
+      ? (index + order.length - 1) % order.length
+      : (index + 1) % order.length;
+  event.preventDefault();
+  selectZone(order[next]);
+});
+
+function createEl(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function renderProjects(items) {
+  const grid = document.getElementById("project-grid");
+  const fragment = document.createDocumentFragment();
+
+  items.forEach((project, index) => {
+    const category = ["product", "research", "engineering"].includes(project.category)
+      ? project.category
+      : "engineering";
+    const card = createEl("article", "project-card" + (project.featured ? " featured" : ""));
+    card.dataset.category = category;
+    card.dataset.search = `${project.name} ${project.fullName} ${project.description} ${project.language} ${project.scope}`.toLowerCase();
+
+    const top = createEl("div", "card-top");
+    top.append(
+      createEl(
+        "span",
+        "",
+        (project.featured ? "FLAGSHIP" : "PUBLIC REPO") +
+          " / " +
+          String(index + 1).padStart(2, "0"),
+      ),
+    );
+    top.append(
+      createEl(
+        "span",
+        "card-symbol",
+        category === "research" ? "⌬" : category === "product" ? "✳" : "◈",
+      ),
+    );
+    card.append(top);
+    card.append(createEl("h3", "", project.name || project.fullName));
+    card.append(createEl("p", "", project.description));
+
+    const tags = createEl("div", "tag-row");
+    [category.toUpperCase(), project.language, project.scope]
+      .filter(Boolean)
+      .slice(0, 3)
+      .forEach((t) => tags.append(createEl("span", "", String(t).toUpperCase())));
+    card.append(tags);
+
+    const links = createEl("div", "card-links");
+    const repoA = createEl("a", "", "Explore Repo ↗");
+    repoA.href = project.url;
+    repoA.target = "_blank";
+    repoA.rel = "noreferrer";
+    links.append(repoA);
+
+    if (project.liveUrl) {
+      const liveA = createEl("a", "live-pill", "Live Demo ↗");
+      liveA.href = project.liveUrl;
+      liveA.target = "_blank";
+      liveA.rel = "noreferrer";
+      links.append(liveA);
+    }
+
+    card.append(links);
+    fragment.append(card);
   });
 
-  function applyFilter() {
-    document.querySelectorAll(".project-card").forEach((card) => {
-      card.hidden = activeFilter !== "all" && card.dataset.category !== activeFilter;
-    });
-  }
-  document.querySelectorAll(".filter").forEach((button) => button.addEventListener("click", () => {
+  grid.replaceChildren(fragment);
+  applyFilter();
+}
+
+function applyFilter() {
+  const q = searchQuery.trim().toLowerCase();
+  document.querySelectorAll(".project-card").forEach((card) => {
+    const catOk = activeFilter === "all" || card.dataset.category === activeFilter;
+    const textOk = !q || (card.dataset.search || card.textContent.toLowerCase()).includes(q);
+    card.hidden = !(catOk && textOk);
+  });
+}
+
+document.querySelectorAll(".filter").forEach((button) =>
+  button.addEventListener("click", () => {
     activeFilter = button.dataset.filter;
     document.querySelectorAll(".filter").forEach((item) => {
       const active = item === button;
@@ -53,43 +188,259 @@
       item.setAttribute("aria-pressed", String(active));
     });
     applyFilter();
-  }));
+  }),
+);
 
-  function element(tag, className, value) {
-    const node = document.createElement(tag);
-    if (className) node.className = className;
-    if (value !== undefined) node.textContent = value;
-    return node;
+const searchInput = document.getElementById("repo-search");
+const searchStatus = document.getElementById("ai-search-status");
+const vectorBtn = document.getElementById("ai-vector-btn");
+
+function cosineSim(a, b) {
+  let dot = 0;
+  for (let i = 0; i < a.length; i++) dot += a[i] * b[i];
+  return dot;
+}
+
+let searchTimer = null;
+searchInput?.addEventListener("input", (e) => {
+  searchQuery = e.target.value || "";
+  if (!vectorSearchReady || !searchQuery.trim()) {
+    if (!searchQuery.trim() && allProjects.length) renderProjects(allProjects);
+    else applyFilter();
+    return;
   }
-  function renderProjects(items) {
-    const grid = document.getElementById("project-grid");
-    const fragment = document.createDocumentFragment();
-    items.forEach((project, index) => {
-      const category = ["product","research","engineering"].includes(project.category) ? project.category : "engineering";
-      const card = element("article", "project-card" + (project.featured ? " featured" : ""));
-      card.dataset.category = category;
-      const top = element("div", "card-top");
-      top.append(element("span", "", (project.featured ? "FEATURED" : "PUBLIC REPOSITORY") + " / " + String(index + 1).padStart(2,"0")));
-      top.append(element("span", "card-symbol", category === "research" ? "⌬" : category === "product" ? "✳" : "◈"));
-      card.append(top);
-      card.append(element("h3", "", project.name || project.fullName));
-      card.append(element("p", "", project.description || "Public repository — description not provided."));
-      const tags = element("div", "tag-row");
-      [category.toUpperCase(), project.language, project.scope].filter(Boolean).slice(0,3).forEach((tag) => tags.append(element("span", "", String(tag).toUpperCase())));
-      card.append(tags);
-      const anchor = element("a", "", "Explore repository ↗");
-      anchor.href = project.url;
-      anchor.target = "_blank";
-      anchor.rel = "noreferrer";
-      card.append(anchor);
-      fragment.append(card);
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(async () => {
+    if (!embedder || !projectEmbeddings.length) return;
+    const out = await embedder(searchQuery, { pooling: "mean", normalize: true });
+    const qVec = out.data;
+    const ranked = allProjects
+      .map((p, idx) => ({ p, score: cosineSim(qVec, projectEmbeddings[idx]) }))
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 9)
+      .map((x) => x.p);
+    searchQuery = "";
+    renderProjects(ranked);
+    searchQuery = e.target.value || "";
+    document.querySelectorAll(".project-card").forEach((c) => {
+      c.hidden = activeFilter !== "all" && c.dataset.category !== activeFilter;
     });
-    grid.replaceChildren(fragment);
-    applyFilter();
+    searchStatus.textContent = `Transformers.js semantic top matches for "${e.target.value}"`;
+  }, 220);
+});
+
+vectorBtn?.addEventListener("click", async () => {
+  if (vectorSearchReady) return;
+  vectorBtn.disabled = true;
+  vectorBtn.textContent = "Loading MiniLM WebAssembly...";
+  searchStatus.textContent = "Loading Xenova/all-MiniLM-L6-v2 in your browser via Transformers.js...";
+  try {
+    const { pipeline } = await import(
+      "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.1.2"
+    );
+    embedder = await pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2");
+    const texts = allProjects.map(
+      (p) => `${p.name} ${p.category} ${p.description} ${p.language}`,
+    );
+    const embeddings = [];
+    for (const t of texts) {
+      const res = await embedder(t, { pooling: "mean", normalize: true });
+      embeddings.push(res.data);
+    }
+    projectEmbeddings = embeddings;
+    vectorSearchReady = true;
+    vectorBtn.textContent = "Transformers.js Active ✓";
+    searchStatus.textContent = `Neural vector search ready across ${allProjects.length} repositories (100% client-side).`;
+  } catch (err) {
+    vectorBtn.disabled = false;
+    vectorBtn.textContent = "Retry Vector Search ⚡";
+    searchStatus.textContent = "Could not load WebAssembly model; instant keyword search remains active.";
   }
-  fetch("projects.json", { cache:"no-store" })
-    .then((response) => { if (!response.ok) throw new Error("Project registry unavailable"); return response.json(); })
-    .then((registry) => { if (Array.isArray(registry.projects) && registry.projects.length) renderProjects(registry.projects); })
-    .catch(() => { /* Keep curated HTML cards as an offline/local-preview fallback. */ });
-  selectZone("ai");
-})();
+});
+
+// Three.js WebGL Orbital Neural Lattice
+async function initThreeHero() {
+  const canvas = document.getElementById("hero-3d");
+  if (!canvas || reducedMotion) return;
+  try {
+    const THREE = await import(
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+    );
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    const rect = canvas.parentElement.getBoundingClientRect();
+    renderer.setSize(rect.width, rect.height);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(45, rect.width / rect.height, 0.1, 100);
+    camera.position.z = 5;
+
+    const geo = new THREE.IcosahedronGeometry(1.55, 1);
+    const wire = new THREE.WireframeGeometry(geo);
+    const line = new THREE.LineSegments(
+      wire,
+      new THREE.LineBasicMaterial({ color: 0xc5f36b, transparent: true, opacity: 0.24 }),
+    );
+    scene.add(line);
+
+    const count = 140;
+    const pos = new Float32Array(count * 3);
+    for (let i = 0; i < count * 3; i++) pos[i] = (Math.random() - 0.5) * 7.5;
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    const points = new THREE.Points(
+      pGeo,
+      new THREE.PointsMaterial({ color: 0x83e6e2, size: 0.04, transparent: true, opacity: 0.65 }),
+    );
+    scene.add(points);
+
+    let mx = 0;
+    let my = 0;
+    window.addEventListener("pointermove", (e) => {
+      mx = (e.clientX / window.innerWidth - 0.5) * 0.4;
+      my = (e.clientY / window.innerHeight - 0.5) * 0.4;
+    });
+
+    const animate = () => {
+      requestAnimationFrame(animate);
+      line.rotation.y += 0.0028;
+      line.rotation.x += 0.0014;
+      points.rotation.y -= 0.0012;
+      camera.position.x += (mx - camera.position.x) * 0.04;
+      camera.position.y += (-my - camera.position.y) * 0.04;
+      camera.lookAt(0, 0, 0);
+      renderer.render(scene, camera);
+    };
+    animate();
+
+    window.addEventListener("resize", () => {
+      const r = canvas.parentElement.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      camera.aspect = r.width / r.height;
+      camera.updateProjectionMatrix();
+      renderer.setSize(r.width, r.height);
+    });
+  } catch {
+    /* Graceful fallback to CSS islands if WebGL/CDN unavailable */
+  }
+}
+
+// p5.js Generative Neural Mesh Canvas (paused when offscreen)
+function initP5Signal() {
+  const host = document.getElementById("p5-signal");
+  if (!host || !window.p5) return;
+  let visible = true;
+  const nodes = [];
+  const count = 36;
+
+  const sketch = (p) => {
+    p.setup = () => {
+      p.createCanvas(host.clientWidth || 900, host.clientHeight || 230);
+      for (let i = 0; i < count; i++) {
+        nodes.push({
+          x: p.random(p.width),
+          y: p.random(p.height),
+          vx: p.random(-0.55, 0.55),
+          vy: p.random(-0.45, 0.45),
+        });
+      }
+      if (reducedMotion) p.noLoop();
+    };
+    p.windowResized = () => {
+      p.resizeCanvas(host.clientWidth || 900, host.clientHeight || 230);
+    };
+    p.draw = () => {
+      if (!visible) return;
+      p.background(12, 16, 27);
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        a.x += a.vx;
+        a.y += a.vy;
+        if (a.x < 0 || a.x > p.width) a.vx *= -1;
+        if (a.y < 0 || a.y > p.height) a.vy *= -1;
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const d = p.dist(a.x, a.y, b.x, b.y);
+          if (d < 130) {
+            p.stroke(197, 243, 107, p.map(d, 0, 130, 140, 0));
+            p.line(a.x, a.y, b.x, b.y);
+          }
+        }
+        const md = p.dist(a.x, a.y, p.mouseX, p.mouseY);
+        if (md < 140) {
+          p.stroke(131, 230, 226, p.map(md, 0, 140, 180, 0));
+          p.line(a.x, a.y, p.mouseX, p.mouseY);
+        }
+        p.noStroke();
+        p.fill(md < 140 ? "#83e6e2" : "#c5f36b");
+        p.circle(a.x, a.y, md < 140 ? 6 : 4);
+      }
+    };
+  };
+
+  new window.p5(sketch, host);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((entries) => {
+      visible = entries[0].isIntersecting;
+    }).observe(host);
+  }
+}
+
+// GSAP + Anime.js Choreography
+function initMotion() {
+  if (reducedMotion) return;
+  if (window.gsap) {
+    if (window.ScrollTrigger) window.gsap.registerPlugin(window.ScrollTrigger);
+    window.gsap.from(".hero-copy > *", {
+      y: 22,
+      opacity: 0,
+      duration: 0.7,
+      stagger: 0.08,
+      ease: "power3.out",
+    });
+    if (window.ScrollTrigger) {
+      window.gsap.from(".about-section > *", {
+        y: 24,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.12,
+        scrollTrigger: { trigger: ".about-section", start: "top 82%", once: true },
+      });
+    }
+  }
+  if (window.anime) {
+    window.anime({
+      targets: ".pixel",
+      translateY: [-6, 6],
+      direction: "alternate",
+      loop: true,
+      easing: "easeInOutSine",
+      duration: 2400,
+      delay: window.anime.stagger(300),
+    });
+  }
+}
+
+fetch("projects.json", { cache: "no-store" })
+  .then((r) => {
+    if (!r.ok) throw new Error("Project registry unavailable");
+    return r.json();
+  })
+  .then((registry) => {
+    if (Array.isArray(registry.projects) && registry.projects.length) {
+      allProjects = registry.projects;
+      const reposEl = document.getElementById("stat-repos");
+      const demosEl = document.getElementById("stat-demos");
+      if (reposEl) reposEl.textContent = String(allProjects.length);
+      if (demosEl) demosEl.textContent = String(allProjects.filter((p) => p.liveUrl).length);
+      renderProjects(allProjects);
+    }
+  })
+  .catch(() => {});
+
+selectZone("ai");
+initThreeHero();
+window.addEventListener("DOMContentLoaded", () => {
+  initP5Signal();
+  initMotion();
+});
