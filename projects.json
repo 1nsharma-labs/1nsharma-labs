@@ -1,403 +1,32 @@
 {
-  "schemaVersion": 5,
-  "generatedAt": "2026-12-20T05:48:00.000Z",
-  "organization": {
-    "name": "AEMY Intelligence Labs",
-    "handle": "1nsharma-labs",
-    "udyamNumber": "UDYAM-UP-43-0216729",
-    "enterpriseType": "Micro (Services)",
-    "location": "Kanpur Nagar, Uttar Pradesh, India",
-    "nicCodes": [
-      "62011",
-      "62012"
-    ]
-  },
-  "source": "Verified GitHub public + client portfolio audit + live HTTP health checks",
-  "knowledgeBase": [
-    {
-      "id": "udyam-identity",
-      "title": "AEMY Intelligence Labs — Registered MSME (Udyam)",
-      "summary": "Officially registered Micro Enterprise (Services) in Kanpur Nagar, Uttar Pradesh (PIN 208005) under Udyam Registration No. UDYAM-UP-43-0216729 (NIC 62011 Software Programming & 62012 Web Design). Founded by Amit Sharma (@1nsharma).",
-      "links": [
-        {
-          "label": "GitHub Org",
-          "url": "https://github.com/1nsharma-labs"
-        },
-        {
-          "label": "Founder Hub",
-          "url": "https://1nsharma.github.io/"
-        }
-      ]
-    },
-    {
-      "id": "ai-security-stack",
-      "title": "Zero-Trust AI Security & LLM FinOps Stack",
-      "summary": "PromptArmor blocks prompt injections and jailbreaks in <2ms; SecretArmor prevents API key leaks in pre-commit & CI; TokenArmor cuts LLM spend with caching, budget caps & PII masking; CloudPrune, KubePrune & DriftArmor eliminate cloud waste.",
-      "links": [
-        {
-          "label": "PromptArmor Demo",
-          "url": "https://1nsharma-labs.github.io/promptarmor/"
-        },
-        {
-          "label": "TokenArmor Demo",
-          "url": "https://1nsharma-labs.github.io/tokenarmor/"
-        },
-        {
-          "label": "SecretArmor Demo",
-          "url": "https://1nsharma-labs.github.io/secretarmor/"
-        }
-      ]
-    },
-    {
-      "id": "mcp-agent-stack",
-      "title": "Autonomous MCP & Developer Infrastructure",
-      "summary": "DroidArmor automates Android devices over fast ADB with MCP; OmniMCP unifies desktop, mobile, and CLI tools; SlashGraph maps codebases & schemas into AST graphs; HiveMesh coordinates multi-agent swarms; DevDaemon heals terminal errors.",
-      "links": [
-        {
-          "label": "DroidArmor Demo",
-          "url": "https://1nsharma-labs.github.io/droidarmor/"
-        },
-        {
-          "label": "SlashGraph Demo",
-          "url": "https://1nsharma-labs.github.io/slashgraph/"
-        },
-        {
-          "label": "OmniMCP Demo",
-          "url": "https://1nsharma-labs.github.io/omnimcp/"
-        }
-      ]
-    },
-    {
-      "id": "bharat-social-impact",
-      "title": "Client Websites, DukaanMitra Org, TapSolar & Social Impact",
-      "summary": "Production websites (Banke Bihari Traders, Petsjanu, Tulika Salon Studio, Kanha Construction), DukaanMitra/MitraOS for Tier-II/III Kirana & Jewellery MSMEs, TapSolar/SolarHub (PM Surya Ghar), HireSaathi, and zero-cost open developer tools.",
-      "links": [
-        {
-          "label": "DukaanMitra Live",
-          "url": "https://dukaanmitra.vercel.app/"
-        },
-        {
-          "label": "Banke Bihari Traders",
-          "url": "https://www.bankebiharitraders.com/"
-        },
-        {
-          "label": "HireSaathi Live",
-          "url": "https://hiresaathi-umber.vercel.app"
-        }
-      ]
-    }
-  ],
-  "clientAndSelfSystems": [
-    {
-      "name": "Royal D2C Engine (Multi-Brand Storefront)",
-      "category": "client",
-      "stack": "PWA · Supabase/Upstash · Shiprocket · MCP",
-      "summary": "Multi-brand D2C commerce engine with brand-separated catalogs, courier connectors & native MCP server (1nsharma/royal-d2c-engine).",
-      "repo": "https://github.com/1nsharma/royal-d2c-engine",
-      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/previews/royal-d2c.html"
-    },
-    {
-      "name": "Frontier — DukaanMitra Munim Jewellery ERP",
-      "category": "dukaanmitra",
-      "stack": "React · TypeScript · GST · Double-Entry",
-      "summary": "Multi-tenant Jewellery ERP, GST billing, Girvi loan ledger, and live 24K/22K/18K gold & silver rate storefront (1nsharma/frontier).",
-      "repo": "https://github.com/1nsharma/frontier",
-      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/previews/munim-erp.html"
-    },
-    {
-      "name": "Banke Bihari Traders",
-      "group": "client",
-      "visibility": "private",
-      "liveUrl": "https://www.bankebiharitraders.com/",
-      "description": "Production commercial business website and digital catalog built for Banke Bihari Traders.",
-      "stack": [
-        "Next.js",
-        "TypeScript",
-        "SEO"
-      ],
-      "scope": "Client Website"
-    },
-    {
-      "name": "Petsjanu.com",
-      "group": "client",
-      "visibility": "private",
-      "liveUrl": "https://petsjanu-com.vercel.app",
-      "description": "Full-stack pet care & storefront web platform built for Petsjanu.",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Vercel"
-      ],
-      "scope": "Client Website"
-    },
-    {
-      "name": "Tulika Salon Studio",
-      "group": "client",
-      "visibility": "private",
-      "liveUrl": "https://tulika-pink.vercel.app",
-      "description": "Local SEO & Google Visibility optimized studio website for Tulika Salon Studio.",
-      "stack": [
-        "TypeScript",
-        "Local SEO",
-        "Vercel"
-      ],
-      "scope": "Client Website"
-    },
-    {
-      "name": "Kanha Construction & Interiors",
-      "group": "client",
-      "visibility": "private",
-      "liveUrl": "https://kanha-construction-interiors.vercel.app",
-      "description": "Portfolio and lead-generation web platform for Kanha Construction & Interiors.",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Vercel"
-      ],
-      "scope": "Client Website"
-    },
-    {
-      "name": "DukaanMitra Live Portal",
-      "group": "dukaanmitra",
-      "visibility": "public",
-      "liveUrl": "https://dukaanmitra.vercel.app/",
-      "description": "WhatsApp-first retail OS & AI Munim platform for Tier-II/III Indian Kirana & MSME merchants.",
-      "stack": [
-        "Next.js",
-        "WhatsApp API",
-        "PostgreSQL"
-      ],
-      "scope": "dukaanmitra-ai"
-    },
-    {
-      "name": "DukaanMitra AI Munim (Pages)",
-      "group": "dukaanmitra",
-      "visibility": "public",
-      "liveUrl": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/",
-      "description": "Static Hindi/Hinglish retail showcase & onboarding hub for DukaanMitra.",
-      "stack": [
-        "Web",
-        "Bharat MSME",
-        "AEO"
-      ],
-      "scope": "dukaanmitra-ai"
-    },
-    {
-      "name": "DukaanMitra / MitraOS Platform",
-      "group": "dukaanmitra",
-      "visibility": "private",
-      "liveUrl": "https://dukaanmitra-mitra-os-amit-sharmas-projects-51de50d7.vercel.app",
-      "description": "Monorepo uniting core-engine, WhatsApp gateway, Android APK builds, and MitraOS web dashboards.",
-      "stack": [
-        "TypeScript",
-        "Prisma",
-        "Redis",
-        "Android APK"
-      ],
-      "scope": "dukaanmitra-ai"
-    },
-    {
-      "name": "DukaanMitra Munim (Jewellery ERP)",
-      "group": "dukaanmitra",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Containerized GST billing, double-entry & girvi ledger, live 24K/22K/18K gold rates, UPI QR & WhatsApp invoices.",
-      "stack": [
-        "Next.js 15",
-        "Docker",
-        "UPI",
-        "OpenWA"
-      ],
-      "scope": "dukaanmitra-ai"
-    },
-    {
-      "name": "TapSolar / SolarHub & SolarWallet",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/previews/tap-solar.html",
-      "description": "Rooftop solar marketplace, PM Surya Ghar Yojana workflows, vendor Android APK, Express API, and P2P solar credit wallet.",
-      "stack": [
-        "TypeScript",
-        "React Native",
-        "Express",
-        "PM Surya Ghar"
-      ],
-      "scope": "Self System"
-    },
-    {
-      "name": "HireSaathi",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": "https://hiresaathi-umber.vercel.app",
-      "description": "Offline-first AI job matching, ATS resume tailoring & interview prep companion in English + Hinglish.",
-      "stack": [
-        "TypeScript",
-        "SQLite",
-        "Ollama"
-      ],
-      "scope": "Self System"
-    },
-    {
-      "name": "The Years of Modi",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": "https://narendramodi-primeministerofindia.vercel.app",
-      "description": "Interactive 3D documentary timeline built with Three.js and modern web animation.",
-      "stack": [
-        "Three.js",
-        "JavaScript",
-        "Interactive"
-      ],
-      "scope": "Self System"
-    },
-    {
-      "name": "AmitAI CallGuard",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Smart call screening & scam protection in English, Hindi, and Telugu for everyday mobile users.",
-      "stack": [
-        "Python",
-        "React",
-        "SQLite",
-        "Twilio"
-      ],
-      "scope": "Self System"
-    },
-    {
-      "name": "Royal D2C Commerce Engine",
-      "group": "client",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Multi-brand D2C commerce engine with storefront PWA, shipping connectors, and native MCP server.",
-      "stack": [
-        "Node.js",
-        "PWA",
-        "MCP",
-        "Vercel"
-      ],
-      "scope": "Client Engine"
-    },
-    {
-      "name": "Gallaryai & Power BI AI Guru",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Gemini prompt-to-image studio and automated Power BI data explanation assistant.",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Gemini API"
-      ],
-      "scope": "Self System"
-    },
-    {
-      "name": "Urlmind, Hive & Sentinel Protocol",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "URL intelligence engine, 17-agent collaborative workspace OS, and cryptographic media provenance system.",
-      "stack": [
-        "TypeScript",
-        "Mermaid",
-        "Multi-Agent"
-      ],
-      "scope": "Self System"
-    },
-    {
-      "name": "AEMY Vertical OS Suites (8 Suites)",
-      "group": "os",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "1nsharma-os, Agency-OS (18% GST + UPI), Restaurant-OS (QR Menu + KDS), Course-OS, Creator-OS, Polyglot-OS, AMIX (Sovereign AI), and AlgoYouTube-OS.",
-      "stack": [
-        "MitraOS",
-        "AMIX",
-        "GST + UPI",
-        "Labs OS"
-      ],
-      "scope": "1nsharma-labs"
-    },
-    {
-      "name": "DukaanMitra Studio",
-      "group": "dukaanmitra",
-      "visibility": "public",
-      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/",
-      "description": "Standalone Next.js 16 + Three.js + GSAP digital engineering studio (rebranded & detached from legacy fork).",
-      "stack": [
-        "Frontend",
-        "Three.js",
-        "GSAP",
-        "Vercel"
-      ],
-      "scope": "dukaanmitra-ai"
-    },
-    {
-      "name": "Amit Corporate",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": "https://amit-corporate.vercel.app",
-      "description": "Enterprise engineering and corporate services showcase built with Rust/TypeScript tooling.",
-      "stack": [
-        "Rust",
-        "Web",
-        "Vercel"
-      ],
-      "scope": "1nsharma"
-    },
-    {
-      "name": "ASI-boty (Blog & AI Hub)",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": "https://blog-rday.vercel.app",
-      "description": "AI systems writing, daily engineering logs, and interactive publishing portal.",
-      "stack": [
-        "TypeScript",
-        "MIT",
-        "Vercel"
-      ],
-      "scope": "1nsharma"
-    },
-    {
-      "name": "Adv-2 Studio",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": "https://adv-2-ten.vercel.app",
-      "description": "Modern commercial landing & interactive web deployment.",
-      "stack": [
-        "JavaScript",
-        "Web",
-        "Vercel"
-      ],
-      "scope": "1nsharma"
-    },
-    {
-      "name": "Frontier (Vite App)",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Full-scale Vite + TypeScript application repository (47 MB) awaiting production domain binding.",
-      "stack": [
-        "TypeScript",
-        "Vite"
-      ],
-      "scope": "1nsharma"
-    },
-    {
-      "name": "Tom-jerry.ai & Re-Cycle ChainSYS",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Autonomous goal-retaker data swarm and blockchain-based sustainable recycling reward platform.",
-      "stack": [
-        "TypeScript",
-        "Vite",
-        "Web3"
-      ],
-      "scope": "1nsharma"
-    }
-  ],
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T17:22:39.584Z",
+  "source": "GitHub public repository API + curated founder profile metadata",
   "projects": [
+    {
+      "name": "SLASH",
+      "fullName": "1nsharma/SLASH",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma/SLASH",
+      "liveUrl": "https://1nsharma.github.io",
+      "category": "product",
+      "pillar": "MCP & Agentic Systems",
+      "featured": true,
+      "description": "Turn URLs, Repositories & Digital Systems into One Unified Intelligence Graph.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 1,
+      "scope": "personal",
+      "topics": [
+        "ai-copilot",
+        "architecture-diagram",
+        "developer-tools",
+        "github-repo-analysis"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-12-07T02:27:25Z",
+      "archived": false
+    },
     {
       "name": "droidarmor",
       "fullName": "1nsharma-labs/droidarmor",
@@ -411,31 +40,16 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "adb",
         "ai-agent",
         "ai-agents",
         "android"
       ],
-      "isFork": false
-    },
-    {
-      "name": "Dukaanmitra.in",
-      "fullName": "dukaanmitra-ai/Dukaanmitra.in",
-      "visibility": "public",
-      "url": "https://github.com/dukaanmitra-ai/Dukaanmitra.in",
-      "liveUrl": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/",
-      "category": "product",
-      "pillar": "Bharat Digital Public Goods",
-      "featured": true,
-      "description": "Dukaanmitra.in open-source repository by AEMY Intelligence Labs.",
-      "language": "TypeScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "dukaanmitra-ai",
-      "topics": [],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-01T19:16:38Z",
+      "archived": false
     },
     {
       "name": "omnimcp",
@@ -450,14 +64,16 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "adb",
         "ai-agents",
         "claude-desktop",
         "cursor"
       ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-01T19:14:07Z",
+      "archived": false
     },
     {
       "name": "promptarmor",
@@ -472,58 +88,16 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "ai-safety",
         "ai-security",
         "anthropic",
         "guardrails"
       ],
-      "isFork": false
-    },
-    {
-      "name": "SLASH",
-      "fullName": "1nsharma/SLASH",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma/SLASH",
-      "liveUrl": "https://1nsharma.github.io",
-      "category": "product",
-      "pillar": "MCP & Agentic Systems",
-      "featured": true,
-      "description": "Turn URLs, Repositories & Digital Systems into One Unified Intelligence Graph.",
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 1,
-      "scope": "1nsharma",
-      "topics": [
-        "ai-copilot",
-        "architecture-diagram",
-        "developer-tools",
-        "github-repo-analysis"
-      ],
-      "isFork": false
-    },
-    {
-      "name": "slashgraph",
-      "fullName": "1nsharma-labs/slashgraph",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/slashgraph",
-      "liveUrl": "https://1nsharma-labs.github.io/slashgraph/",
-      "category": "engineering",
-      "pillar": "MCP & Agentic Systems",
-      "featured": true,
-      "description": "Universal Codebase & System Architecture Intelligence Graph for AI Agents (Powered by Urlmind & SLASH)",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "ai-agent",
-        "architecture",
-        "ast-parser",
-        "claude-desktop"
-      ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-01T19:11:48Z",
+      "archived": false
     },
     {
       "name": "tokenarmor",
@@ -538,14 +112,40 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "ai-gateway",
         "anthropic",
         "budget-quota",
         "caching"
       ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-01T19:09:53Z",
+      "archived": false
+    },
+    {
+      "name": "slashgraph",
+      "fullName": "1nsharma-labs/slashgraph",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma-labs/slashgraph",
+      "liveUrl": "https://1nsharma-labs.github.io/slashgraph/",
+      "category": "engineering",
+      "pillar": "MCP & Agentic Systems",
+      "featured": true,
+      "description": "Universal Codebase & System Architecture Intelligence Graph for AI Agents (Powered by Urlmind & SLASH)",
+      "language": "JavaScript",
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "ai-agent",
+        "architecture",
+        "ast-parser",
+        "claude-desktop"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:29Z",
+      "archived": false
     },
     {
       "name": "secretarmor",
@@ -560,53 +160,42 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 0,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "api-keys",
         "devsecops",
         "gitguardian-alternative",
         "nodejs"
       ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-01T19:21:06Z",
+      "archived": false
     },
     {
-      "name": "super-cli",
-      "fullName": "superhypersource/super-cli",
-      "visibility": "public",
-      "url": "https://github.com/superhypersource/super-cli",
-      "liveUrl": "https://superhypersource.github.io/super-cli/",
+      "name": "1nsharma",
+      "fullName": "1nsharma/1nsharma",
+      "url": "https://github.com/1nsharma/1nsharma",
       "category": "engineering",
-      "pillar": "Developer & Mesh Tooling",
-      "featured": true,
-      "description": "Flagship CLI + MCP-first developer tool from superhypersource (Phase 1 TypeScript, Phase 2 Rust native seam)",
-      "language": "TypeScript",
-      "license": "Open Source",
-      "stars": 0,
-      "scope": "superhypersource",
-      "topics": [],
-      "isFork": false
+      "featured": false,
+      "description": "Founder Profile of Amit Sharma (Aemy / @1nsharma) — AEMY Intelligence Labs, SLASH & DukaanMitra",
+      "language": null,
+      "stars": 1,
+      "updatedAt": "2026-12-20T05:09:37Z",
+      "archived": false,
+      "scope": "personal"
     },
     {
-      "name": "agenthub",
-      "fullName": "1nsharma-labs/agenthub",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/agenthub",
-      "liveUrl": "https://1nsharma-labs.github.io/agenthub/",
-      "category": "product",
-      "pillar": "MCP & Agentic Systems",
+      "name": "1nsharma.github.io",
+      "fullName": "1nsharma/1nsharma.github.io",
+      "url": "https://github.com/1nsharma/1nsharma.github.io",
+      "category": "engineering",
       "featured": false,
-      "description": "The Open-Source Hub & Package Manager for AI Agents, Workflows & Virtual Coworkers (The GitHub of AI Agents)",
-      "language": "JavaScript",
-      "license": "Open Source",
+      "description": "Official Hub of Amit Sharma (Aemy / @1nsharma) — AI Systems Builder, Open-Source Developer Infrastructure (SLASH) & Bharat SMB Automation (DukaanMitra).",
+      "language": "HTML",
       "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "agent-hub",
-        "ai-agents",
-        "claude-desktop",
-        "cursor"
-      ],
-      "isFork": false
+      "updatedAt": "2026-12-07T02:27:25Z",
+      "archived": false,
+      "scope": "personal"
     },
     {
       "name": "browser-os",
@@ -621,53 +210,11 @@
       "language": "JavaScript",
       "license": "Open Source",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [],
-      "isFork": false
-    },
-    {
-      "name": "cloudprune",
-      "fullName": "1nsharma-labs/cloudprune",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/cloudprune",
-      "liveUrl": "https://1nsharma-labs.github.io/cloudprune/",
-      "category": "research",
-      "pillar": "FinOps & Cost Armor",
-      "featured": false,
-      "description": "The Open-Source Cloud Waste & Zombie Resource Killer for AWS & GCP",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "aws",
-        "cloud-cost",
-        "cloud-waste",
-        "devops"
-      ],
-      "isFork": false
-    },
-    {
-      "name": "compliguard",
-      "fullName": "1nsharma-labs/compliguard",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/compliguard",
-      "liveUrl": "https://1nsharma-labs.github.io/compliguard/",
-      "category": "research",
-      "pillar": "AI Security & Governance",
-      "featured": false,
-      "description": "The Open-Source SOC 2 & ISO 27001 Continuous Compliance & Evidence Engine",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "compliance",
-        "devsecops",
-        "hipaa",
-        "iso27001"
-      ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-20T05:09:34Z",
+      "archived": false
     },
     {
       "name": "devdaemon",
@@ -682,80 +229,16 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "ai-agent",
         "claude-desktop",
         "cli",
         "cursor"
       ],
-      "isFork": false
-    },
-    {
-      "name": "driftarmor",
-      "fullName": "1nsharma-labs/driftarmor",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/driftarmor",
-      "liveUrl": "https://1nsharma-labs.github.io/driftarmor/",
-      "category": "research",
-      "pillar": "FinOps & Cost Armor",
-      "featured": false,
-      "description": "The Open-Source Terraform Drift Detector & Cloud Cost Firewall",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "aws",
-        "cloud-cost",
-        "devops",
-        "drift-detection"
-      ],
-      "isFork": false
-    },
-    {
-      "name": "hivemesh",
-      "fullName": "1nsharma-labs/hivemesh",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/hivemesh",
-      "liveUrl": "https://1nsharma-labs.github.io/hivemesh/",
-      "category": "engineering",
-      "pillar": "MCP & Agentic Systems",
-      "featured": false,
-      "description": "Autonomous Multi-Agent Workspace Orchestration Mesh & Event Blackboard (Powered by Hive)",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "ai-agent",
-        "autonomous-agents",
-        "claude-desktop",
-        "cursor"
-      ],
-      "isFork": false
-    },
-    {
-      "name": "kubeprune",
-      "fullName": "1nsharma-labs/kubeprune",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/kubeprune",
-      "liveUrl": "https://1nsharma-labs.github.io/kubeprune/",
-      "category": "research",
-      "pillar": "FinOps & Cost Armor",
-      "featured": false,
-      "description": "The Open-Source Kubernetes Over-Provisioning & Pod Waste Killer",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [
-        "aws-eks",
-        "cloud-cost",
-        "devops",
-        "finops"
-      ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-01T19:18:49Z",
+      "archived": false
     },
     {
       "name": "Universal-Engineering-OS",
@@ -770,43 +253,207 @@
       "language": "Python",
       "license": "Apache-2.0",
       "stars": 1,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:39Z",
+      "archived": false
     },
     {
-      "name": "devstack-box",
-      "fullName": "superhypersource/devstack-box",
+      "name": "cloudprune",
+      "fullName": "1nsharma-labs/cloudprune",
       "visibility": "public",
-      "url": "https://github.com/superhypersource/devstack-box",
-      "liveUrl": "https://superhypersource.github.io/devstack-box/",
-      "category": "engineering",
-      "pillar": "Developer & Mesh Tooling",
+      "url": "https://github.com/1nsharma-labs/cloudprune",
+      "liveUrl": "https://1nsharma-labs.github.io/cloudprune/",
+      "category": "research",
+      "pillar": "FinOps & Cost Armor",
       "featured": false,
-      "description": "Modular Docker, DevContainer, Idea-to-Stack & Browser Studio generator",
+      "description": "The Open-Source Cloud Waste & Zombie Resource Killer for AWS & GCP",
       "language": "JavaScript",
-      "license": "MIT",
-      "stars": 0,
-      "scope": "superhypersource",
-      "topics": [],
-      "isFork": false
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "aws",
+        "cloud-cost",
+        "cloud-waste",
+        "devops"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:38Z",
+      "archived": false
     },
     {
-      "name": "hypergit",
-      "fullName": "superhypersource/hypergit",
+      "name": "driftarmor",
+      "fullName": "1nsharma-labs/driftarmor",
       "visibility": "public",
-      "url": "https://github.com/superhypersource/hypergit",
-      "liveUrl": "https://superhypersource.github.io/hypergit/",
-      "category": "engineering",
-      "pillar": "Developer & Mesh Tooling",
+      "url": "https://github.com/1nsharma-labs/driftarmor",
+      "liveUrl": "https://1nsharma-labs.github.io/driftarmor/",
+      "category": "research",
+      "pillar": "FinOps & Cost Armor",
       "featured": false,
-      "description": "Clean-room, Hyper Open-Source Git workbench, TUI, CLI, and stdio MCP server (AGPLv3)",
-      "language": "TypeScript",
+      "description": "The Open-Source Terraform Drift Detector & Cloud Cost Firewall",
+      "language": "JavaScript",
       "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "aws",
+        "cloud-cost",
+        "devops",
+        "drift-detection"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:37Z",
+      "archived": false
+    },
+    {
+      "name": "compliguard",
+      "fullName": "1nsharma-labs/compliguard",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma-labs/compliguard",
+      "liveUrl": "https://1nsharma-labs.github.io/compliguard/",
+      "category": "research",
+      "pillar": "AI Security & Governance",
+      "featured": false,
+      "description": "The Open-Source SOC 2 & ISO 27001 Continuous Compliance & Evidence Engine",
+      "language": "JavaScript",
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "compliance",
+        "devsecops",
+        "hipaa",
+        "iso27001"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:37Z",
+      "archived": false
+    },
+    {
+      "name": "agenthub",
+      "fullName": "1nsharma-labs/agenthub",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma-labs/agenthub",
+      "liveUrl": "https://1nsharma-labs.github.io/agenthub/",
+      "category": "product",
+      "pillar": "MCP & Agentic Systems",
+      "featured": false,
+      "description": "The Open-Source Hub & Package Manager for AI Agents, Workflows & Virtual Coworkers (The GitHub of AI Agents)",
+      "language": "JavaScript",
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "agent-hub",
+        "ai-agents",
+        "claude-desktop",
+        "cursor"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:30Z",
+      "archived": false
+    },
+    {
+      "name": "hivemesh",
+      "fullName": "1nsharma-labs/hivemesh",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma-labs/hivemesh",
+      "liveUrl": "https://1nsharma-labs.github.io/hivemesh/",
+      "category": "engineering",
+      "pillar": "MCP & Agentic Systems",
+      "featured": false,
+      "description": "Autonomous Multi-Agent Workspace Orchestration Mesh & Event Blackboard (Powered by Hive)",
+      "language": "JavaScript",
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "ai-agent",
+        "autonomous-agents",
+        "claude-desktop",
+        "cursor"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:29Z",
+      "archived": false
+    },
+    {
+      "name": "kubeprune",
+      "fullName": "1nsharma-labs/kubeprune",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma-labs/kubeprune",
+      "liveUrl": "https://1nsharma-labs.github.io/kubeprune/",
+      "category": "research",
+      "pillar": "FinOps & Cost Armor",
+      "featured": false,
+      "description": "The Open-Source Kubernetes Over-Provisioning & Pod Waste Killer",
+      "language": "JavaScript",
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "aws-eks",
+        "cloud-cost",
+        "devops",
+        "finops"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-15T18:07:55Z",
+      "archived": false
+    },
+    {
+      "name": "mowgali",
+      "fullName": "1nsharma/mowgali",
+      "url": "https://github.com/1nsharma/mowgali",
+      "category": "engineering",
+      "featured": false,
+      "description": "[Archived] Experimental UI prototype superseded by Mowglai.",
+      "language": "HTML",
       "stars": 0,
-      "scope": "superhypersource",
-      "topics": [],
-      "isFork": false
+      "updatedAt": "2026-12-07T02:27:51Z",
+      "archived": true,
+      "scope": "personal"
+    },
+    {
+      "name": "Hiresaathi-astra-",
+      "fullName": "1nsharma/Hiresaathi-astra-",
+      "url": "https://github.com/1nsharma/Hiresaathi-astra-",
+      "category": "engineering",
+      "featured": false,
+      "description": "[Archived] Early AI workforce experiment superseded by HireSaathi and HiveMesh.",
+      "language": null,
+      "stars": 0,
+      "updatedAt": "2026-12-07T02:27:37Z",
+      "archived": true,
+      "scope": "personal"
+    },
+    {
+      "name": "Amit-Sharma-port",
+      "fullName": "1nsharma/Amit-Sharma-port",
+      "url": "https://github.com/1nsharma/Amit-Sharma-port",
+      "category": "engineering",
+      "featured": false,
+      "description": "[Archived] AI Studio data explanation prototype superseded by Power-BI-AI-Guru.",
+      "language": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-12-07T02:27:37Z",
+      "archived": true,
+      "scope": "personal"
+    },
+    {
+      "name": "gallaryaiu",
+      "fullName": "1nsharma/gallaryaiu",
+      "url": "https://github.com/1nsharma/gallaryaiu",
+      "category": "engineering",
+      "featured": false,
+      "description": "[Archived] AI Studio image generation prototype superseded by Gallaryai.",
+      "language": "TypeScript",
+      "stars": 0,
+      "updatedAt": "2026-12-07T02:27:36Z",
+      "archived": true,
+      "scope": "personal"
     },
     {
       "name": "mcp-forge",
@@ -821,14 +468,42 @@
       "language": "TypeScript",
       "license": "MIT",
       "stars": 0,
-      "scope": "1nsharma",
+      "scope": "personal",
       "topics": [
         "ai-agents",
         "cli",
         "mcp",
         "model-context-protocol"
       ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-07T02:27:25Z",
+      "archived": false
+    },
+    {
+      "name": "1nsharma-labs.github.io",
+      "fullName": "1nsharma-labs/1nsharma-labs.github.io",
+      "url": "https://github.com/1nsharma-labs/1nsharma-labs.github.io",
+      "category": "engineering",
+      "featured": false,
+      "description": "Official Root Portal for AEMY Intelligence Labs (1nsharma-labs) — MSME AI Systems, FinOps & Security Suite",
+      "language": "HTML",
+      "stars": 0,
+      "updatedAt": "2026-12-20T16:30:21Z",
+      "archived": false,
+      "scope": "organization"
+    },
+    {
+      "name": "1nsharma-labs",
+      "fullName": "1nsharma-labs/1nsharma-labs",
+      "url": "https://github.com/1nsharma-labs/1nsharma-labs",
+      "category": "engineering",
+      "featured": false,
+      "description": "AEMY Intelligence Labs (1nsharma-labs) — Interactive Engineering Universe, Open-Source AI Security, FinOps & MCP Showcase",
+      "language": "HTML",
+      "stars": 0,
+      "updatedAt": "2026-12-20T05:09:33Z",
+      "archived": false,
+      "scope": "organization"
     },
     {
       "name": "repostitch",
@@ -843,48 +518,16 @@
       "language": "TypeScript",
       "license": "MIT",
       "stars": 0,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "ai-agents",
         "developer-tools",
         "github",
         "open-source"
       ],
-      "isFork": false
-    },
-    {
-      "name": "repostitch",
-      "fullName": "superhypersource/repostitch",
-      "visibility": "public",
-      "url": "https://github.com/superhypersource/repostitch",
-      "liveUrl": "https://superhypersource.github.io/repostitch/",
-      "category": "product",
-      "pillar": "Developer & Mesh Tooling",
-      "featured": false,
-      "description": "Stitch open-source GitHub repositories into one live, playable frontend in the browser",
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 0,
-      "scope": "superhypersource",
-      "topics": [],
-      "isFork": false
-    },
-    {
-      "name": "repostitch-launch",
-      "fullName": "superhypersource/repostitch-launch",
-      "visibility": "public",
-      "url": "https://github.com/superhypersource/repostitch-launch",
-      "liveUrl": "https://superhypersource.github.io/repostitch-launch/",
-      "category": "engineering",
-      "pillar": "Developer & Mesh Tooling",
-      "featured": false,
-      "description": "RepoStitch v1.0.0 launch hub, press broadside deck, Q1 2027 community-growth proposal, and GitHub launch kit",
-      "language": "HTML",
-      "license": "Open Source",
-      "stars": 0,
-      "scope": "superhypersource",
-      "topics": [],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-12-09T19:32:35Z",
+      "archived": false
     },
     {
       "name": "vramarmor",
@@ -899,65 +542,29 @@
       "language": "JavaScript",
       "license": "Open Source",
       "stars": 0,
-      "scope": "1nsharma-labs",
+      "scope": "organization",
       "topics": [
         "apple-silicon",
         "claude-desktop",
         "cuda",
         "cursor"
       ],
-      "isFork": false
+      "isFork": false,
+      "updatedAt": "2026-11-15T18:54:52Z",
+      "archived": false
     },
     {
-      "name": "bharat-gst-billing",
-      "fullName": "1nsharma-labs/bharat-gst-billing",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/bharat-gst-billing",
-      "liveUrl": "https://dicecodes.com/free-gst-software-documentation/",
+      "name": ".github",
+      "fullName": "1nsharma-labs/.github",
+      "url": "https://github.com/1nsharma-labs/.github",
       "category": "engineering",
-      "pillar": "Bharat Digital Public Goods",
       "featured": false,
-      "description": "Free invoice builder & GST billing software for India. Make GST invoices, quotations, bills of supply and credit notes as PDF; GSTR-1/3B reports. Free invoice maker for shops, freelancers & small businesses. Free Tally alternative: open source, 100% offline, no signup, no limits.",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [],
-      "isFork": true
-    },
-    {
-      "name": "bharat-jugalbandi-ai",
-      "fullName": "1nsharma-labs/bharat-jugalbandi-ai",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/bharat-jugalbandi-ai",
-      "liveUrl": "https://docs.jugalbandi.opennyai.org/",
-      "category": "engineering",
-      "pillar": "Bharat Digital Public Goods",
-      "featured": false,
-      "description": "Jugalbandi (JB) Manager is a full AI-powered conversational chatbot platform. It's platform agnostic and can serve multiple channels such as WhatsApp or custom web interfaces. It can handle conversations in both text and voice across any language. It comes with Bhashini Speech models out of the box and can failover to Azure.",
-      "language": "JavaScript",
-      "license": "Apache-2.0",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [],
-      "isFork": true
-    },
-    {
-      "name": "upi-pg",
-      "fullName": "1nsharma-labs/upi-pg",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/upi-pg",
-      "liveUrl": null,
-      "category": "engineering",
-      "pillar": "Bharat Digital Public Goods",
-      "featured": false,
-      "description": "Open Source - Free UPI QR Code & Payment Link Generator",
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 1,
-      "scope": "1nsharma-labs",
-      "topics": [],
-      "isFork": true
+      "description": "Official Organization Profile for 1nsharma-labs",
+      "language": null,
+      "stars": 0,
+      "updatedAt": "2026-11-15T17:39:44Z",
+      "archived": false,
+      "scope": "organization"
     }
   ]
 }
