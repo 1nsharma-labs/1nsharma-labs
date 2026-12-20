@@ -4,23 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10131f">
-  <meta name="description" content="Amit Sharma — Founder and Product Engineer building AI-native business systems, open-source software, and experimental technology. Explore the 1nsharma-labs engineering universe.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Amit Sharma — The Engineering Universe">
-  <meta property="og:description" content="Explore AI systems, engineering projects, research labs, and open-source work.">
-  <title>Amit Sharma — The Engineering Universe</title>
+  <title>AEMY Intelligence Labs (1nsharma-labs) — Open-Source AI Governance, FinOps &amp; Systems Universe</title>
+  <meta name="description" content="AEMY Intelligence Labs (1nsharma-labs) by Amit Sharma in Kanpur, India. Open-source AI security firewalls (PromptArmor, SecretArmor), LLM FinOps (TokenArmor), mobile/MCP agents (DroidArmor, OmniMCP), and architecture graphs (SlashGraph)." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Amit Sharma (Aemy / @1nsharma)" />
+  <link rel="canonical" href="https://1nsharma-labs.github.io/1nsharma-labs/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AEMY Intelligence Labs (1nsharma-labs)" />
+  <meta property="og:url" content="https://1nsharma-labs.github.io/1nsharma-labs/" />
+  <meta property="og:title" content="AEMY Intelligence Labs (1nsharma-labs) — Open-Source AI &amp; Systems Universe" />
+  <meta property="og:description" content="Explore 25+ public open-source repositories &amp; 24 live interactive GitHub Pages demos across AI security, FinOps, MCP tooling, and Bharat SMB automation." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AEMY Intelligence Labs (1nsharma-labs)" />
+  <meta name="twitter:description" content="Open-source AI governance, FinOps, and autonomous developer infrastructure built in Kanpur, India." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://1nsharma-labs.github.io/1nsharma-labs/#org",
+        "name": "AEMY Intelligence Labs",
+        "alternateName": ["1nsharma-labs", "AEMY Labs"],
+        "url": "https://1nsharma-labs.github.io/1nsharma-labs/",
+        "founder": { "@id": "https://1nsharma.github.io/#amit-sharma" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kanpur",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/1nsharma-labs",
+          "https://github.com/1nsharma",
+          "https://github.com/superhypersource",
+          "https://1nsharma.github.io/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://1nsharma.github.io/#amit-sharma",
+        "name": "Amit Sharma",
+        "alternateName": ["Aemy", "1nsharma"],
+        "url": "https://1nsharma.github.io/"
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://1nsharma-labs.github.io/1nsharma-labs/#webpage",
+        "url": "https://1nsharma-labs.github.io/1nsharma-labs/",
+        "name": "AEMY Intelligence Labs — Engineering Universe",
+        "isPartOf": { "@id": "https://1nsharma-labs.github.io/1nsharma-labs/#org" },
+        "description": "Interactive showcase of public open-source tools and live demos across 1nsharma-labs, superhypersource, 1nsharma, and DukaanMitra."
+      },
+      {
+        "@type": "ItemList",
+        "name": "Flagship Public Repositories",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "PromptArmor", "url": "https://1nsharma-labs.github.io/promptarmor/" },
+          { "@type": "ListItem", "position": 2, "name": "TokenArmor", "url": "https://1nsharma-labs.github.io/tokenarmor/" },
+          { "@type": "ListItem", "position": 3, "name": "DroidArmor", "url": "https://1nsharma-labs.github.io/droidarmor/" },
+          { "@type": "ListItem", "position": 4, "name": "SecretArmor", "url": "https://1nsharma-labs.github.io/secretarmor/" },
+          { "@type": "ListItem", "position": 5, "name": "SlashGraph", "url": "https://1nsharma-labs.github.io/slashgraph/" },
+          { "@type": "ListItem", "position": 6, "name": "OmniMCP", "url": "https://1nsharma-labs.github.io/omnimcp/" },
+          { "@type": "ListItem", "position": 7, "name": "SLASH", "url": "https://github.com/1nsharma/SLASH" },
+          { "@type": "ListItem", "position": 8, "name": "DukaanMitra", "url": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.2/lib/p5.min.js" defer></script>
+  <script type="module" src="app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#world">Skip to the world</a>
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="AEMY Engineering Universe home"><span class="brand-mark">A</span><span>AEMY<span class="brand-muted"> / LABS</span></span></a>
+    <a class="brand" href="#home" aria-label="AEMY Intelligence Labs home"><span class="brand-mark">A</span><span>AEMY<span class="brand-muted"> / LABS</span></span></a>
     <nav aria-label="Main navigation">
-      <a href="#world">Explore</a><a href="#projects">Projects</a><a href="#about">About</a>
+      <a href="#world">Explore</a><a href="#signal-lab">Signal Lab</a><a href="#projects">Projects</a><a href="#about">About</a>
     </nav>
     <a class="top-cta" href="https://github.com/1nsharma-labs" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
   </header>
@@ -28,73 +99,116 @@
   <main id="home">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> INDEPENDENT ENGINEERING UNIVERSE <span class="eyebrow-line"></span> EST. 2026</div>
+        <div class="eyebrow"><span class="pulse"></span> AEMY INTELLIGENCE LABS <span class="eyebrow-line"></span> KANPUR · IN</div>
         <h1 id="hero-title">Build worlds.<br><span>Ship systems.</span></h1>
-        <p class="hero-lede">I'm Amit Sharma — a founder and product engineer building AI-native business systems, useful software, and experimental technology.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#world">Enter the world <span>↓</span></a><a class="button button-quiet" href="https://github.com/1nsharma" target="_blank" rel="noreferrer">View GitHub ↗</a></div>
-        <div class="hero-meta"><span>01 / EXPLORE</span><span>AI · SOFTWARE · RESEARCH</span></div>
+        <p class="hero-lede">Open-source AI governance, FinOps gateways, MCP developer tools, and Bharat SMB rails — engineered by Amit Sharma (<code>@1nsharma</code>).</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore 25+ Tools <span>↓</span></a>
+          <a class="button button-quiet" href="https://1nsharma.github.io/" target="_blank" rel="noreferrer">Founder Hub ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong id="stat-repos">25</strong> PUBLIC REPOS</span>
+          <span><strong id="stat-demos">24</strong> LIVE PAGES</span>
+          <span>THREE.JS · GSAP · ANIME · P5 · TRANSFORMERS.JS</span>
+        </div>
       </div>
-      <div class="hero-art" aria-label="Abstract low-poly floating islands illustration">
+      <div class="hero-art" aria-label="Interactive 3D orbital neural lattice and floating islands">
+        <canvas id="hero-3d" aria-hidden="true"></canvas>
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
         <div class="planet planet-back"></div><div class="island island-top"><i></i><b></b><span></span></div>
         <div class="island island-main"><i></i><b></b><span></span><em></em></div>
         <div class="island island-small"><i></i><b></b></div>
         <div class="pixel pixel-one"></div><div class="pixel pixel-two"></div><div class="pixel pixel-three"></div>
-        <div class="art-label label-top">SYSTEMS ONLINE <span>●</span></div><div class="art-label label-bottom">KANPUR, IN <span>26.4° N</span></div>
+        <div class="art-label label-top">WEBGL LATTICE ONLINE <span>●</span></div><div class="art-label label-bottom">KANPUR, IN <span>26.4° N</span></div>
       </div>
     </section>
 
     <section class="world-section" id="world">
       <div class="section-heading">
         <div><div class="eyebrow">THE PLAYABLE MAP / 001</div><h2>Choose your <span>destination.</span></h2></div>
-        <p>Explore the universe. Select an island or use your keyboard to move between zones.</p>
+        <p>Explore the AEMY ecosystem. Select an island or use your keyboard to move between zones.</p>
       </div>
       <div class="world-shell">
         <div class="world-toolbar"><span><i class="live-dot"></i> WORLD INSTANCE: AEMY-01</span><span class="controls-hint">MOVE <kbd>←</kbd><kbd>→</kbd> OR <kbd>A</kbd><kbd>D</kbd> <span class="hint-divider">·</span> SELECT <kbd>ENTER</kbd></span></div>
         <div class="world-map" role="group" aria-label="Interactive world destinations">
           <div class="world-sky"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
           <div class="world-sun"></div>
-          <button class="zone zone-ai active" data-zone="ai" aria-pressed="true"><span class="zone-icon">✳</span><span class="zone-name">AI SYSTEMS</span><span class="zone-sub">01 / BUILD</span><span class="zone-island"></span></button>
-          <button class="zone zone-labs" data-zone="labs" aria-pressed="false"><span class="zone-icon">⌘</span><span class="zone-name">ENGINEERING LABS</span><span class="zone-sub">02 / EXPERIMENT</span><span class="zone-island"></span></button>
-          <button class="zone zone-products" data-zone="products" aria-pressed="false"><span class="zone-icon">◇</span><span class="zone-name">PRODUCT WORLD</span><span class="zone-sub">03 / SHIP</span><span class="zone-island"></span></button>
-          <button class="zone zone-research" data-zone="research" aria-pressed="false"><span class="zone-icon">◎</span><span class="zone-name">RESEARCH OUTPOST</span><span class="zone-sub">04 / DISCOVER</span><span class="zone-island"></span></button>
+          <button class="zone zone-ai active" data-zone="ai" aria-pressed="true"><span class="zone-icon">✳</span><span class="zone-name">AI SECURITY</span><span class="zone-sub">01 / GUARD</span><span class="zone-island"></span></button>
+          <button class="zone zone-labs" data-zone="labs" aria-pressed="false"><span class="zone-icon">⌘</span><span class="zone-name">MCP &amp; AGENTS</span><span class="zone-sub">02 / AUTOMATE</span><span class="zone-island"></span></button>
+          <button class="zone zone-products" data-zone="products" aria-pressed="false"><span class="zone-icon">◇</span><span class="zone-name">BHARAT SYSTEMS</span><span class="zone-sub">03 / SHIP</span><span class="zone-island"></span></button>
+          <button class="zone zone-research" data-zone="research" aria-pressed="false"><span class="zone-icon">◎</span><span class="zone-name">CLOUD FINOPS</span><span class="zone-sub">04 / OPTIMIZE</span><span class="zone-island"></span></button>
           <div class="world-ground"></div><div class="player" aria-hidden="true"><span class="player-shadow"></span><span class="player-body"><i></i><b></b></span><span class="player-tag">YOU</span></div>
           <div class="world-coordinate">MAP 01 <span>↗</span> OPEN WORLD</div>
         </div>
         <div class="zone-detail" aria-live="polite">
-          <div class="zone-detail-index" id="zone-index">01</div><div class="zone-detail-copy"><div class="eyebrow" id="zone-kicker">BUILD / AI SYSTEMS</div><h3 id="zone-title">Intelligence with boundaries.</h3><p id="zone-description">Designing AI-native workflows where automation stays useful, observable, and accountable.</p></div><a class="zone-link" id="zone-link" href="#projects">Explore projects <span>↗</span></a>
+          <div class="zone-detail-index" id="zone-index">01</div><div class="zone-detail-copy"><div class="eyebrow" id="zone-kicker">GUARD / AI SECURITY</div><h3 id="zone-title">Deterministic guardrails at sub-2ms.</h3><p id="zone-description">PromptArmor, SecretArmor, and TokenArmor protect LLM pipelines from prompt injections, secret leaks, and runaway spend.</p></div><a class="zone-link" id="zone-link" href="#projects">Explore projects <span>↗</span></a>
         </div>
       </div>
-      <p class="map-note">This is an interactive 2.5D web world — use the island portals to explore. Keyboard controls are supported; reduced-motion preferences are respected.</p>
+      <p class="map-note">Interactive 2.5D web world powered by Anime.js choreography &amp; keyboard navigation; reduced-motion preferences are respected.</p>
+    </section>
+
+    <section class="signal-section" id="signal-lab">
+      <div class="section-heading">
+        <div><div class="eyebrow">GENERATIVE TOPOLOGY / 002</div><h2>Live <span>Neural Mesh</span> Canvas.</h2></div>
+        <p>Interactive p5.js particle topology representing node connectivity across 1nsharma-labs, superhypersource, and DukaanMitra. Move your cursor to excite nodes.</p>
+      </div>
+      <div class="p5-shell">
+        <div id="p5-signal" aria-label="Interactive p5.js generative node graph"></div>
+        <div class="p5-overlay">
+          <span>P5.JS TOPOLOGY · AUTO-PAUSED OFF-SCREEN</span>
+          <span id="p5-nodes-label">NODES: 36 ACTIVE</span>
+        </div>
+      </div>
     </section>
 
     <section class="projects-section" id="projects">
       <div class="section-heading">
-        <div><div class="eyebrow">SELECTED WORK / 002</div><h2>Things being <span>built.</span></h2></div>
-        <p>Projects and experiments, presented with their actual public repository links. Status and metrics are not inferred.</p>
+        <div><div class="eyebrow">LIVE ECOSYSTEM REGISTRY / 003</div><h2>Every public repo &amp; <span>live demo.</span></h2></div>
+        <p>All active public repositories across 1nsharma-labs, superhypersource, 1nsharma, and DukaanMitra with verified GitHub Pages links.</p>
       </div>
+
+      <div class="ai-search-shell">
+        <div class="ai-search-row">
+          <input id="repo-search" type="search" placeholder="Search tools or ask by intent (e.g. 'prompt injection', 'android adb', 'kubernetes cost', 'gst')..." aria-label="Search repositories" />
+          <button id="ai-vector-btn" class="button button-quiet" type="button">Enable Transformers.js Vector Search ⚡</button>
+        </div>
+        <div id="ai-search-status" class="ai-search-status">Instant keyword filter active · Optional in-browser WebAssembly embeddings via Transformers.js (no API keys).</div>
+      </div>
+
       <div class="project-filters" role="group" aria-label="Filter projects">
-        <button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="product" aria-pressed="false">Products</button><button class="filter" data-filter="research" aria-pressed="false">Research</button><button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button>
+        <button class="filter active" data-filter="all" aria-pressed="true">All work</button>
+        <button class="filter" data-filter="product" aria-pressed="false">Products</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Security &amp; FinOps</button>
+        <button class="filter" data-filter="engineering" aria-pressed="false">Agents &amp; Infra</button>
       </div>
+
       <div class="project-grid" id="project-grid">
-        <article class="project-card featured" data-category="product"><div class="card-top"><span>FLAGSHIP / 001</span><span class="card-symbol">✳</span></div><h3>DukaanMitra</h3><p>WhatsApp-first business operating system for Indian small retailers. Exploring event-driven retail workflows and business automation.</p><div class="tag-row"><span>AI SYSTEMS</span><span>RETAIL</span><span>SAAS</span></div><a href="https://github.com/1nsharma/Dukaanmitra-MitraOS" target="_blank" rel="noreferrer">Explore repository <b>↗</b></a></article>
-        <article class="project-card" data-category="engineering"><div class="card-top"><span>ENGINEERING / 002</span><span class="card-symbol">◈</span></div><h3>SolarHub</h3><p>Solar marketplace and service-network platform with web admin, mobile, backend, shared packages, and automated tests.</p><div class="tag-row"><span>PLATFORM</span><span>MOBILE</span><span>BACKEND</span></div><a href="https://github.com/1nsharma/solar-hub" target="_blank" rel="noreferrer">Explore repository <b>↗</b></a></article>
-        <article class="project-card" data-category="research"><div class="card-top"><span>RESEARCH / 005</span><span class="card-symbol">⌬</span></div><h3>Sentinel Protocol</h3><p>Experimental research prototype exploring digital provenance, media integrity, entropy-based signals, and cryptographic signing.</p><div class="tag-row"><span>PROVENANCE</span><span>CRYPTOGRAPHY</span></div><a href="https://github.com/1nsharma/sentinel-protocol" target="_blank" rel="noreferrer">Explore repository <b>↗</b></a></article>
-        <article class="project-card" data-category="engineering"><div class="card-top"><span>EXPERIMENT / 006</span><span class="card-symbol">✧</span></div><h3>Mowglai</h3><p>Interactive frontend and 3D experience exploring modern web graphics, animation, and performance techniques.</p><div class="tag-row"><span>THREE.JS</span><span>GSAP</span><span>WEB</span></div><a href="https://github.com/1nsharma/mowglai" target="_blank" rel="noreferrer">Explore repository <b>↗</b></a></article>
+        <article class="project-card featured" data-category="research"><div class="card-top"><span>FLAGSHIP / 01</span><span class="card-symbol">✳</span></div><h3>PromptArmor</h3><p>Sub-2ms prompt injection, jailbreak &amp; LLM guardrail firewall.</p><div class="tag-row"><span>SECURITY</span><span>JAVASCRIPT</span><span>1NSHARMA-LABS</span></div><div class="card-links"><a href="https://github.com/1nsharma-labs/promptarmor" target="_blank" rel="noreferrer">Repo ↗</a><a class="live-pill" href="https://1nsharma-labs.github.io/promptarmor/" target="_blank" rel="noreferrer">Live Demo ↗</a></div></article>
+        <article class="project-card featured" data-category="research"><div class="card-top"><span>FLAGSHIP / 02</span><span class="card-symbol">⌬</span></div><h3>TokenArmor</h3><p>Open-source AI gateway and token FinOps firewall for OpenAI, Anthropic &amp; Gemini.</p><div class="tag-row"><span>FINOPS</span><span>JAVASCRIPT</span><span>1NSHARMA-LABS</span></div><div class="card-links"><a href="https://github.com/1nsharma-labs/tokenarmor" target="_blank" rel="noreferrer">Repo ↗</a><a class="live-pill" href="https://1nsharma-labs.github.io/tokenarmor/" target="_blank" rel="noreferrer">Live Demo ↗</a></div></article>
+        <article class="project-card featured" data-category="product"><div class="card-top"><span>FLAGSHIP / 03</span><span class="card-symbol">◈</span></div><h3>DroidArmor</h3><p>Autonomous AI mobile agent &amp; fast ADB automation CLI for Android (MCP Native).</p><div class="tag-row"><span>ANDROID</span><span>MCP</span><span>1NSHARMA-LABS</span></div><div class="card-links"><a href="https://github.com/1nsharma-labs/droidarmor" target="_blank" rel="noreferrer">Repo ↗</a><a class="live-pill" href="https://1nsharma-labs.github.io/droidarmor/" target="_blank" rel="noreferrer">Live Demo ↗</a></div></article>
+        <article class="project-card featured" data-category="research"><div class="card-top"><span>FLAGSHIP / 04</span><span class="card-symbol">⌬</span></div><h3>SecretArmor</h3><p>Zero-trust secret sprawl &amp; API key leak prevention firewall.</p><div class="tag-row"><span>DEVSECOPS</span><span>JAVASCRIPT</span><span>1NSHARMA-LABS</span></div><div class="card-links"><a href="https://github.com/1nsharma-labs/secretarmor" target="_blank" rel="noreferrer">Repo ↗</a><a class="live-pill" href="https://1nsharma-labs.github.io/secretarmor/" target="_blank" rel="noreferrer">Live Demo ↗</a></div></article>
+        <article class="project-card featured" data-category="engineering"><div class="card-top"><span>FLAGSHIP / 05</span><span class="card-symbol">◈</span></div><h3>SlashGraph</h3><p>Universal codebase &amp; system architecture intelligence graph for AI agents.</p><div class="tag-row"><span>AST</span><span>MCP</span><span>1NSHARMA-LABS</span></div><div class="card-links"><a href="https://github.com/1nsharma-labs/slashgraph" target="_blank" rel="noreferrer">Repo ↗</a><a class="live-pill" href="https://1nsharma-labs.github.io/slashgraph/" target="_blank" rel="noreferrer">Live Demo ↗</a></div></article>
+        <article class="project-card featured" data-category="engineering"><div class="card-top"><span>FLAGSHIP / 06</span><span class="card-symbol">◈</span></div><h3>OmniMCP</h3><p>Universal Model Context Protocol (MCP) hub &amp; autonomous agent workspace.</p><div class="tag-row"><span>MCP</span><span>SQLITE</span><span>1NSHARMA-LABS</span></div><div class="card-links"><a href="https://github.com/1nsharma-labs/omnimcp" target="_blank" rel="noreferrer">Repo ↗</a><a class="live-pill" href="https://1nsharma-labs.github.io/omnimcp/" target="_blank" rel="noreferrer">Live Demo ↗</a></div></article>
       </div>
-      <div class="projects-foot"><span>FEATURED PROJECTS FROM THE FOUNDER PROFILE</span><a href="https://github.com/1nsharma?tab=repositories" target="_blank" rel="noreferrer">Browse public repositories ↗</a></div>
+      <div class="projects-foot"><span>VERIFIED LIVE REPOSITORIES ACROSS AEMY ECOSYSTEM</span><a href="https://github.com/1nsharma-labs" target="_blank" rel="noreferrer">Browse 1nsharma-labs on GitHub ↗</a></div>
     </section>
 
     <section class="about-section" id="about">
       <div class="about-stamp">AEMY<br><span>LABS</span></div>
-      <div class="about-copy"><div class="eyebrow">THE BUILDER / 003</div><h2>Product before<br><span>architecture theatre.</span></h2><p>I'm Amit Sharma, a founder and product engineer focused on turning operational workflows into usable software. I work across AI, automation, SaaS, and multi-tenant systems.</p><div class="principles"><div><b>01</b><span>Deterministic systems where correctness matters.</span></div><div><b>02</b><span>AI with explicit boundaries, evidence, and failure handling.</span></div><div><b>03</b><span>Security and multi-tenancy considered from the beginning.</span></div><div><b>04</b><span>Tests and operational evidence over unsupported claims.</span></div></div></div>
+      <div class="about-copy"><div class="eyebrow">THE BUILDER / 004</div><h2>Product before<br><span>architecture theatre.</span></h2><p>AEMY Intelligence Labs is an Udyam-registered software studio based in Kanpur, India, founded by Amit Sharma (@1nsharma). We build deterministic developer infrastructure, local-first AI security, and WhatsApp-native retail tools.</p><div class="principles"><div><b>01</b><span>Deterministic systems where correctness matters.</span></div><div><b>02</b><span>AI with explicit boundaries, evidence, and failure handling.</span></div><div><b>03</b><span>Zero-secret leaks, pre-commit guardrails &amp; open-source clarity.</span></div><div><b>04</b><span>Live interactive demos over slide decks.</span></div></div></div>
     </section>
 
     <section class="connect-section">
-      <div><div class="eyebrow">OPEN CHANNELS / 004</div><h2>Let's build what<br><span>comes next.</span></h2></div>
-      <div class="connect-links"><a href="https://github.com/1nsharma" target="_blank" rel="noreferrer"><span>GitHub</span><b>Code & repositories</b><i>↗</i></a><a href="https://github.com/1nsharma-labs" target="_blank" rel="noreferrer"><span>1nsharma-labs</span><b>Organization & open source</b><i>↗</i></a><a href="https://in.linkedin.com/in/amitsharmaakaaemydukaanmitra" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>Professional network</b><i>↗</i></a><a href="https://dev.to/ameyinsisde" target="_blank" rel="noreferrer"><span>DEV Community</span><b>Writing & engineering notes</b><i>↗</i></a></div>
+      <div><div class="eyebrow">OPEN CHANNELS / 005</div><h2>Let's build what<br><span>comes next.</span></h2></div>
+      <div class="connect-links">
+        <a href="https://github.com/1nsharma-labs" target="_blank" rel="noreferrer"><span>1nsharma-labs</span><b>AI Security, FinOps &amp; MCP Org</b><i>↗</i></a>
+        <a href="https://github.com/superhypersource" target="_blank" rel="noreferrer"><span>superhypersource</span><b>Hyper Open-Source Tooling</b><i>↗</i></a>
+        <a href="https://1nsharma.github.io/" target="_blank" rel="noreferrer"><span>Founder Hub (1nsharma)</span><b>Amit Sharma Portfolio &amp; SLASH</b><i>↗</i></a>
+        <a href="https://github.com/sponsors/1nsharma" target="_blank" rel="noreferrer"><span>GitHub Sponsors</span><b>Support Open-Source Work</b><i>↗</i></a>
+        <a href="https://dev.to/ameyinsisde" target="_blank" rel="noreferrer"><span>DEV Community</span><b>Engineering &amp; Architecture Notes</b><i>↗</i></a>
+      </div>
     </section>
   </main>
-  <footer><a class="brand" href="#home"><span class="brand-mark">A</span><span>AEMY<span class="brand-muted"> / LABS</span></span></a><span>BUILT FOR CURIOSITY. ENGINEERED WITH INTENT.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <footer><a class="brand" href="#home"><span class="brand-mark">A</span><span>AEMY<span class="brand-muted"> / LABS</span></span></a><span>KANPUR, INDIA · <a href="sitemap.xml">SITEMAP</a> · <a href="llms.txt">LLMS.TXT</a></span><a href="#home">BACK TO TOP ↑</a></footer>
 </body>
 </html>
