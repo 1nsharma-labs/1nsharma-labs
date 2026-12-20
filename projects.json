@@ -306,7 +306,7 @@
       "name": "DukaanMitra Studio",
       "group": "dukaanmitra",
       "visibility": "public",
-      "liveUrl": "https://github.com/dukaanmitra-ai/dukaanmitra-studio",
+      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/",
       "description": "Standalone Next.js 16 + Three.js + GSAP digital engineering studio (rebranded & detached from legacy fork).",
       "stack": [
         "Frontend",
