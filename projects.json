@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 4,
-  "generatedAt": "2026-12-20T05:35:00.000Z",
+  "schemaVersion": 5,
+  "generatedAt": "2026-12-20T05:48:00.000Z",
   "organization": {
     "name": "AEMY Intelligence Labs",
     "handle": "1nsharma-labs",
@@ -314,6 +314,84 @@
         "Labs OS"
       ],
       "scope": "1nsharma-labs"
+    },
+    {
+      "name": "Mowglai",
+      "group": "self",
+      "visibility": "public",
+      "liveUrl": "https://mowglai.vercel.app/",
+      "description": "AI-native web & digital engineering frontend platform with interactive 3D/motion showcase.",
+      "stack": [
+        "Frontend",
+        "Three.js",
+        "GSAP",
+        "Vercel"
+      ],
+      "scope": "1nsharma"
+    },
+    {
+      "name": "Amit Corporate",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": "https://amit-corporate.vercel.app",
+      "description": "Enterprise engineering and corporate services showcase built with Rust/TypeScript tooling.",
+      "stack": [
+        "Rust",
+        "Web",
+        "Vercel"
+      ],
+      "scope": "1nsharma"
+    },
+    {
+      "name": "ASI-boty (Blog & AI Hub)",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": "https://blog-rday.vercel.app",
+      "description": "AI systems writing, daily engineering logs, and interactive publishing portal.",
+      "stack": [
+        "TypeScript",
+        "MIT",
+        "Vercel"
+      ],
+      "scope": "1nsharma"
+    },
+    {
+      "name": "Adv-2 Studio",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": "https://adv-2-ten.vercel.app",
+      "description": "Modern commercial landing & interactive web deployment.",
+      "stack": [
+        "JavaScript",
+        "Web",
+        "Vercel"
+      ],
+      "scope": "1nsharma"
+    },
+    {
+      "name": "Frontier (Vite App)",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Full-scale Vite + TypeScript application repository (47 MB) awaiting production domain binding.",
+      "stack": [
+        "TypeScript",
+        "Vite"
+      ],
+      "scope": "1nsharma"
+    },
+    {
+      "name": "Tom-jerry.ai & Re-Cycle ChainSYS",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Autonomous goal-retaker data swarm and blockchain-based sustainable recycling reward platform.",
+      "stack": [
+        "TypeScript",
+        "Vite",
+        "Web3"
+      ],
+      "scope": "1nsharma"
     }
   ],
   "projects": [
