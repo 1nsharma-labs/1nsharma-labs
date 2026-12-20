@@ -25,7 +25,6 @@
 - HireSaathi: https://hiresaathi-umber.vercel.app
 - The Years of Modi: https://narendramodi-primeministerofindia.vercel.app
 - TapSolar / SolarHub & SolarWallet: Rooftop solar marketplace & PM Surya Ghar Yojana platform (Private)
-- SecureQA Workstation: Windows .msi/.exe QA suite under mowglai-org (Private)
 
 ## Core Open-Source Pillars
 1. AI Security & Governance: PromptArmor (<2ms guardrail), SecretArmor (API key leak prevention), CompliGuard (SOC 2 / ISO 27001).
