@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-20T05:15:00.000Z",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-20T05:35:00.000Z",
   "organization": {
     "name": "AEMY Intelligence Labs",
     "handle": "1nsharma-labs",
@@ -12,7 +12,7 @@
       "62012"
     ]
   },
-  "source": "Verified GitHub public repository audit + live GitHub Pages health checks",
+  "source": "Verified GitHub public + client portfolio audit + live HTTP health checks",
   "knowledgeBase": [
     {
       "id": "udyam-identity",
@@ -69,24 +69,258 @@
     },
     {
       "id": "bharat-social-impact",
-      "title": "Bharat MSME & Tier-II/III Social Impact (DukaanMitra / MitraOS)",
-      "summary": "Built from Kanpur for Tier-II/III shopkeepers and small businesses: WhatsApp-first Hindi/Hinglish retail operations (DukaanMitra), offline GST billing open-source forks (bharat-gst-billing), UPI QR generators (upi-pg), and zero-cost open developer tools.",
+      "title": "Client Websites, DukaanMitra Org, TapSolar & Social Impact",
+      "summary": "Production websites (Banke Bihari Traders, Petsjanu, Tulika Salon Studio, Kanha Construction), DukaanMitra/MitraOS for Tier-II/III Kirana & Jewellery MSMEs, TapSolar/SolarHub (PM Surya Ghar), HireSaathi, and zero-cost open developer tools.",
       "links": [
         {
-          "label": "DukaanMitra Portal",
-          "url": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/"
+          "label": "DukaanMitra Live",
+          "url": "https://dukaanmitra.vercel.app/"
         },
         {
-          "label": "Bharat GST Fork",
-          "url": "https://github.com/1nsharma-labs/bharat-gst-billing"
+          "label": "Banke Bihari Traders",
+          "url": "https://www.bankebiharitraders.com/"
+        },
+        {
+          "label": "HireSaathi Live",
+          "url": "https://hiresaathi-umber.vercel.app"
         }
       ]
+    }
+  ],
+  "clientAndSelfSystems": [
+    {
+      "name": "Banke Bihari Traders",
+      "group": "client",
+      "visibility": "private",
+      "liveUrl": "https://www.bankebiharitraders.com/",
+      "description": "Production commercial business website and digital catalog built for Banke Bihari Traders.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "SEO"
+      ],
+      "scope": "Client Website"
+    },
+    {
+      "name": "Petsjanu.com",
+      "group": "client",
+      "visibility": "private",
+      "liveUrl": "https://petsjanu-com.vercel.app",
+      "description": "Full-stack pet care & storefront web platform built for Petsjanu.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Vercel"
+      ],
+      "scope": "Client Website"
+    },
+    {
+      "name": "Tulika Salon Studio",
+      "group": "client",
+      "visibility": "private",
+      "liveUrl": "https://tulika-pink.vercel.app",
+      "description": "Local SEO & Google Visibility optimized studio website for Tulika Salon Studio.",
+      "stack": [
+        "TypeScript",
+        "Local SEO",
+        "Vercel"
+      ],
+      "scope": "Client Website"
+    },
+    {
+      "name": "Kanha Construction & Interiors",
+      "group": "client",
+      "visibility": "private",
+      "liveUrl": "https://kanha-construction-interiors.vercel.app",
+      "description": "Portfolio and lead-generation web platform for Kanha Construction & Interiors.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Vercel"
+      ],
+      "scope": "Client Website"
+    },
+    {
+      "name": "DukaanMitra Live Portal",
+      "group": "dukaanmitra",
+      "visibility": "public",
+      "liveUrl": "https://dukaanmitra.vercel.app/",
+      "description": "WhatsApp-first retail OS & AI Munim platform for Tier-II/III Indian Kirana & MSME merchants.",
+      "stack": [
+        "Next.js",
+        "WhatsApp API",
+        "PostgreSQL"
+      ],
+      "scope": "dukaanmitra-ai"
+    },
+    {
+      "name": "DukaanMitra AI Munim (Pages)",
+      "group": "dukaanmitra",
+      "visibility": "public",
+      "liveUrl": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/",
+      "description": "Static Hindi/Hinglish retail showcase & onboarding hub for DukaanMitra.",
+      "stack": [
+        "Web",
+        "Bharat MSME",
+        "AEO"
+      ],
+      "scope": "dukaanmitra-ai"
+    },
+    {
+      "name": "DukaanMitra / MitraOS Platform",
+      "group": "dukaanmitra",
+      "visibility": "private",
+      "liveUrl": "https://dukaanmitra-mitra-os-amit-sharmas-projects-51de50d7.vercel.app",
+      "description": "Monorepo uniting core-engine, WhatsApp gateway, Android APK builds, and MitraOS web dashboards.",
+      "stack": [
+        "TypeScript",
+        "Prisma",
+        "Redis",
+        "Android APK"
+      ],
+      "scope": "dukaanmitra-ai"
+    },
+    {
+      "name": "DukaanMitra Munim (Jewellery ERP)",
+      "group": "dukaanmitra",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Containerized GST billing, double-entry & girvi ledger, live 24K/22K/18K gold rates, UPI QR & WhatsApp invoices.",
+      "stack": [
+        "Next.js 15",
+        "Docker",
+        "UPI",
+        "OpenWA"
+      ],
+      "scope": "dukaanmitra-ai"
+    },
+    {
+      "name": "TapSolar / SolarHub & SolarWallet",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Rooftop solar marketplace, PM Surya Ghar Yojana workflows, vendor Android APK, Express API, and P2P solar credit wallet.",
+      "stack": [
+        "TypeScript",
+        "React Native",
+        "Express",
+        "PM Surya Ghar"
+      ],
+      "scope": "Self System"
+    },
+    {
+      "name": "HireSaathi",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": "https://hiresaathi-umber.vercel.app",
+      "description": "Offline-first AI job matching, ATS resume tailoring & interview prep companion in English + Hinglish.",
+      "stack": [
+        "TypeScript",
+        "SQLite",
+        "Ollama"
+      ],
+      "scope": "Self System"
+    },
+    {
+      "name": "The Years of Modi",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": "https://narendramodi-primeministerofindia.vercel.app",
+      "description": "Interactive 3D documentary timeline built with Three.js and modern web animation.",
+      "stack": [
+        "Three.js",
+        "JavaScript",
+        "Interactive"
+      ],
+      "scope": "Self System"
+    },
+    {
+      "name": "SecureQA Workstation",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Windows desktop QA & verification workstation packaged as .msi and .exe installers (mowglai-org).",
+      "stack": [
+        "TypeScript",
+        "Windows .msi",
+        ".exe"
+      ],
+      "scope": "mowglai-org"
+    },
+    {
+      "name": "AmitAI CallGuard",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Smart call screening & scam protection in English, Hindi, and Telugu for everyday mobile users.",
+      "stack": [
+        "Python",
+        "React",
+        "SQLite",
+        "Twilio"
+      ],
+      "scope": "Self System"
+    },
+    {
+      "name": "Royal D2C Commerce Engine",
+      "group": "client",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Multi-brand D2C commerce engine with storefront PWA, shipping connectors, and native MCP server.",
+      "stack": [
+        "Node.js",
+        "PWA",
+        "MCP",
+        "Vercel"
+      ],
+      "scope": "Client Engine"
+    },
+    {
+      "name": "Gallaryai & Power BI AI Guru",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "Gemini prompt-to-image studio and automated Power BI data explanation assistant.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Gemini API"
+      ],
+      "scope": "Self System"
+    },
+    {
+      "name": "Urlmind, Hive & Sentinel Protocol",
+      "group": "self",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "URL intelligence engine, 17-agent collaborative workspace OS, and cryptographic media provenance system.",
+      "stack": [
+        "TypeScript",
+        "Mermaid",
+        "Multi-Agent"
+      ],
+      "scope": "Self System"
+    },
+    {
+      "name": "AEMY Vertical OS Suites (8 Suites)",
+      "group": "os",
+      "visibility": "private",
+      "liveUrl": null,
+      "description": "1nsharma-os, Agency-OS (18% GST + UPI), Restaurant-OS (QR Menu + KDS), Course-OS, Creator-OS, Polyglot-OS, AMIX (Sovereign AI), and AlgoYouTube-OS.",
+      "stack": [
+        "MitraOS",
+        "AMIX",
+        "GST + UPI",
+        "Labs OS"
+      ],
+      "scope": "1nsharma-labs"
     }
   ],
   "projects": [
     {
       "name": "droidarmor",
       "fullName": "1nsharma-labs/droidarmor",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/droidarmor",
       "liveUrl": "https://1nsharma-labs.github.io/droidarmor/",
       "category": "product",
@@ -108,6 +342,7 @@
     {
       "name": "Dukaanmitra.in",
       "fullName": "dukaanmitra-ai/Dukaanmitra.in",
+      "visibility": "public",
       "url": "https://github.com/dukaanmitra-ai/Dukaanmitra.in",
       "liveUrl": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/",
       "category": "product",
@@ -124,6 +359,7 @@
     {
       "name": "omnimcp",
       "fullName": "1nsharma-labs/omnimcp",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/omnimcp",
       "liveUrl": "https://1nsharma-labs.github.io/omnimcp/",
       "category": "engineering",
@@ -145,6 +381,7 @@
     {
       "name": "promptarmor",
       "fullName": "1nsharma-labs/promptarmor",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/promptarmor",
       "liveUrl": "https://1nsharma-labs.github.io/promptarmor/",
       "category": "research",
@@ -166,6 +403,7 @@
     {
       "name": "SLASH",
       "fullName": "1nsharma/SLASH",
+      "visibility": "public",
       "url": "https://github.com/1nsharma/SLASH",
       "liveUrl": "https://1nsharma.github.io",
       "category": "product",
@@ -187,6 +425,7 @@
     {
       "name": "slashgraph",
       "fullName": "1nsharma-labs/slashgraph",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/slashgraph",
       "liveUrl": "https://1nsharma-labs.github.io/slashgraph/",
       "category": "engineering",
@@ -208,6 +447,7 @@
     {
       "name": "tokenarmor",
       "fullName": "1nsharma-labs/tokenarmor",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/tokenarmor",
       "liveUrl": "https://1nsharma-labs.github.io/tokenarmor/",
       "category": "research",
@@ -229,6 +469,7 @@
     {
       "name": "secretarmor",
       "fullName": "1nsharma-labs/secretarmor",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/secretarmor",
       "liveUrl": "https://1nsharma-labs.github.io/secretarmor/",
       "category": "research",
@@ -250,6 +491,7 @@
     {
       "name": "super-cli",
       "fullName": "superhypersource/super-cli",
+      "visibility": "public",
       "url": "https://github.com/superhypersource/super-cli",
       "liveUrl": "https://superhypersource.github.io/super-cli/",
       "category": "engineering",
@@ -266,6 +508,7 @@
     {
       "name": "agenthub",
       "fullName": "1nsharma-labs/agenthub",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/agenthub",
       "liveUrl": "https://1nsharma-labs.github.io/agenthub/",
       "category": "product",
@@ -287,6 +530,7 @@
     {
       "name": "browser-os",
       "fullName": "1nsharma-labs/browser-os",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/browser-os",
       "liveUrl": "https://1nsharma-labs.github.io/browser-os/",
       "category": "product",
@@ -303,6 +547,7 @@
     {
       "name": "cloudprune",
       "fullName": "1nsharma-labs/cloudprune",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/cloudprune",
       "liveUrl": "https://1nsharma-labs.github.io/cloudprune/",
       "category": "research",
@@ -324,6 +569,7 @@
     {
       "name": "compliguard",
       "fullName": "1nsharma-labs/compliguard",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/compliguard",
       "liveUrl": "https://1nsharma-labs.github.io/compliguard/",
       "category": "research",
@@ -345,6 +591,7 @@
     {
       "name": "devdaemon",
       "fullName": "1nsharma-labs/devdaemon",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/devdaemon",
       "liveUrl": "https://1nsharma-labs.github.io/devdaemon/",
       "category": "engineering",
@@ -366,6 +613,7 @@
     {
       "name": "driftarmor",
       "fullName": "1nsharma-labs/driftarmor",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/driftarmor",
       "liveUrl": "https://1nsharma-labs.github.io/driftarmor/",
       "category": "research",
@@ -387,6 +635,7 @@
     {
       "name": "hivemesh",
       "fullName": "1nsharma-labs/hivemesh",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/hivemesh",
       "liveUrl": "https://1nsharma-labs.github.io/hivemesh/",
       "category": "engineering",
@@ -408,6 +657,7 @@
     {
       "name": "kubeprune",
       "fullName": "1nsharma-labs/kubeprune",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/kubeprune",
       "liveUrl": "https://1nsharma-labs.github.io/kubeprune/",
       "category": "research",
@@ -429,6 +679,7 @@
     {
       "name": "Universal-Engineering-OS",
       "fullName": "1nsharma-labs/Universal-Engineering-OS",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/Universal-Engineering-OS",
       "liveUrl": null,
       "category": "engineering",
@@ -445,6 +696,7 @@
     {
       "name": "devstack-box",
       "fullName": "superhypersource/devstack-box",
+      "visibility": "public",
       "url": "https://github.com/superhypersource/devstack-box",
       "liveUrl": "https://superhypersource.github.io/devstack-box/",
       "category": "engineering",
@@ -461,6 +713,7 @@
     {
       "name": "hypergit",
       "fullName": "superhypersource/hypergit",
+      "visibility": "public",
       "url": "https://github.com/superhypersource/hypergit",
       "liveUrl": "https://superhypersource.github.io/hypergit/",
       "category": "engineering",
@@ -477,6 +730,7 @@
     {
       "name": "mcp-forge",
       "fullName": "1nsharma/mcp-forge",
+      "visibility": "public",
       "url": "https://github.com/1nsharma/mcp-forge",
       "liveUrl": "https://1nsharma.github.io",
       "category": "engineering",
@@ -498,6 +752,7 @@
     {
       "name": "repostitch",
       "fullName": "1nsharma-labs/repostitch",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/repostitch",
       "liveUrl": "https://repostitch.vercel.app",
       "category": "product",
@@ -519,6 +774,7 @@
     {
       "name": "repostitch",
       "fullName": "superhypersource/repostitch",
+      "visibility": "public",
       "url": "https://github.com/superhypersource/repostitch",
       "liveUrl": "https://superhypersource.github.io/repostitch/",
       "category": "product",
@@ -535,6 +791,7 @@
     {
       "name": "repostitch-launch",
       "fullName": "superhypersource/repostitch-launch",
+      "visibility": "public",
       "url": "https://github.com/superhypersource/repostitch-launch",
       "liveUrl": "https://superhypersource.github.io/repostitch-launch/",
       "category": "engineering",
@@ -551,6 +808,7 @@
     {
       "name": "vramarmor",
       "fullName": "1nsharma-labs/vramarmor",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/vramarmor",
       "liveUrl": "https://1nsharma-labs.github.io/vramarmor/",
       "category": "engineering",
@@ -572,6 +830,7 @@
     {
       "name": "bharat-gst-billing",
       "fullName": "1nsharma-labs/bharat-gst-billing",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/bharat-gst-billing",
       "liveUrl": "https://dicecodes.com/free-gst-software-documentation/",
       "category": "engineering",
@@ -588,6 +847,7 @@
     {
       "name": "bharat-jugalbandi-ai",
       "fullName": "1nsharma-labs/bharat-jugalbandi-ai",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/bharat-jugalbandi-ai",
       "liveUrl": "https://docs.jugalbandi.opennyai.org/",
       "category": "engineering",
@@ -604,6 +864,7 @@
     {
       "name": "upi-pg",
       "fullName": "1nsharma-labs/upi-pg",
+      "visibility": "public",
       "url": "https://github.com/1nsharma-labs/upi-pg",
       "liveUrl": null,
       "category": "engineering",
