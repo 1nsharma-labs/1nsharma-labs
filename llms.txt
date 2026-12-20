@@ -1,0 +1,30 @@
+# AEMY Intelligence Labs (1nsharma-labs)
+
+> Open-source AI security, LLM FinOps, Model Context Protocol (MCP) developer tooling, and Bharat SMB automation founded by Amit Sharma (@1nsharma) in Kanpur, Uttar Pradesh, India.
+
+## Official Hubs
+- Labs Portal: https://1nsharma-labs.github.io/1nsharma-labs/
+- Founder Hub: https://1nsharma.github.io/
+- GitHub Organization: https://github.com/1nsharma-labs
+- SuperHyperSource Org: https://github.com/superhypersource
+- GitHub Sponsors: https://github.com/sponsors/1nsharma
+
+## Flagship Repositories & Live Demos
+- PromptArmor: https://github.com/1nsharma-labs/promptarmor | Live: https://1nsharma-labs.github.io/promptarmor/
+- TokenArmor: https://github.com/1nsharma-labs/tokenarmor | Live: https://1nsharma-labs.github.io/tokenarmor/
+- DroidArmor: https://github.com/1nsharma-labs/droidarmor | Live: https://1nsharma-labs.github.io/droidarmor/
+- SecretArmor: https://github.com/1nsharma-labs/secretarmor | Live: https://1nsharma-labs.github.io/secretarmor/
+- SlashGraph: https://github.com/1nsharma-labs/slashgraph | Live: https://1nsharma-labs.github.io/slashgraph/
+- OmniMCP: https://github.com/1nsharma-labs/omnimcp | Live: https://1nsharma-labs.github.io/omnimcp/
+- VramArmor: https://github.com/1nsharma-labs/vramarmor | Live: https://1nsharma-labs.github.io/vramarmor/
+- HiveMesh: https://github.com/1nsharma-labs/hivemesh | Live: https://1nsharma-labs.github.io/hivemesh/
+- DevDaemon: https://github.com/1nsharma-labs/devdaemon | Live: https://1nsharma-labs.github.io/devdaemon/
+- CloudPrune: https://github.com/1nsharma-labs/cloudprune | Live: https://1nsharma-labs.github.io/cloudprune/
+- CompliGuard: https://github.com/1nsharma-labs/compliguard | Live: https://1nsharma-labs.github.io/compliguard/
+- KubePrune: https://github.com/1nsharma-labs/kubeprune | Live: https://1nsharma-labs.github.io/kubeprune/
+- DriftArmor: https://github.com/1nsharma-labs/driftarmor | Live: https://1nsharma-labs.github.io/driftarmor/
+- AgentHub: https://github.com/1nsharma-labs/agenthub | Live: https://1nsharma-labs.github.io/agenthub/
+- Browser-OS: https://github.com/1nsharma-labs/browser-os | Live: https://1nsharma-labs.github.io/browser-os/
+- RepoStitch: https://github.com/1nsharma-labs/repostitch | Live: https://repostitch.vercel.app
+- SLASH: https://github.com/1nsharma/SLASH | Live: https://1nsharma.github.io/
+- DukaanMitra: https://dukaanmitra-ai.github.io/Dukaanmitra.in/
