@@ -24,30 +24,35 @@ const architectures = {
 const zones = {
   ai: { index: "01", kicker: "GUARD / AI SECURITY", title: "Deterministic guardrails at sub-2ms.", description: "PromptArmor, SecretArmor, and TokenArmor protect LLM pipelines from prompt injections, secret leaks, and runaway spend.", href: "https://1nsharma-labs.github.io/promptarmor/", label: "Launch PromptArmor" },
   labs: { index: "02", kicker: "AUTOMATE / MCP & AGENTS", title: "Make every codebase & device agent-ready.", description: "DroidArmor, OmniMCP, SlashGraph, HiveMesh, and DevDaemon give coding agents AST maps, ADB mobile control, and self-healing shells.", href: "https://1nsharma-labs.github.io/droidarmor/", label: "Launch DroidArmor" },
-  products: { index: "03", kicker: "SHIP / BHARAT SYSTEMS", title: "Zero-bloat software for Indian SMBs.", description: "DukaanMitra (MitraOS), SLASH, and RepoStitch connect WhatsApp-first retail operations with modular open-source stacks.", href: "https://dukaanmitra-ai.github.io/Dukaanmitra.in/", label: "Open DukaanMitra" },
+  products: { index: "03", kicker: "SHIP / BHARAT SYSTEMS", title: "Zero-bloat software for Indian SMBs.", description: "DukaanMitra (MitraOS), TapSolar / SolarHub, HireSaathi, and client web platforms built for real Bharat workflows.", href: "https://dukaanmitra.vercel.app/", label: "Open DukaanMitra" },
   research: { index: "04", kicker: "OPTIMIZE / CLOUD FINOPS", title: "Kill zombie cloud & GPU waste automatically.", description: "CloudPrune, KubePrune, DriftArmor, CompliGuard, and VramArmor cut AWS, GCP, Kubernetes, and local VRAM overhead.", href: "https://1nsharma-labs.github.io/tokenarmor/", label: "Launch TokenArmor" }
 };
 
 let allProjects = [];
+let allClientSystems = [];
 let knowledgeBase = [];
 let activeFilter = "all";
+let activeClientGroup = "all";
 let searchQuery = "";
 let vectorSearchReady = false;
 let embedder = null;
 let projectEmbeddings = [];
 let currentZone = "ai";
 
+function createEl(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
 function renderArchitecture(key) {
   const host = document.getElementById("k-layers");
   if (!host) return;
   const items = architectures[key] || architectures.security;
   const nodes = items.map((it) => {
-    const card = document.createElement("div");
-    card.className = "k-layer";
-    const s = document.createElement("span"); s.textContent = it.step;
-    const h = document.createElement("h4"); h.textContent = it.title;
-    const p = document.createElement("p"); p.textContent = it.desc;
-    card.append(s, h, p);
+    const card = createEl("div", "k-layer");
+    card.append(createEl("span", "", it.step), createEl("h4", "", it.title), createEl("p", "", it.desc));
     return card;
   });
   host.replaceChildren(...nodes);
@@ -71,11 +76,8 @@ function renderOverviewItem(id) {
   document.getElementById("overview-body").textContent = item.summary;
   const linksEl = document.getElementById("overview-links");
   const anchors = (item.links || []).map((l) => {
-    const a = document.createElement("a");
-    a.href = l.url;
-    a.target = "_blank";
-    a.rel = "noreferrer";
-    a.textContent = `${l.label} ↗`;
+    const a = createEl("a", "", `${l.label} ↗`);
+    a.href = l.url; a.target = "_blank"; a.rel = "noreferrer";
     return a;
   });
   linksEl.replaceChildren(...anchors);
@@ -85,6 +87,59 @@ document.querySelectorAll(".prompt-chip").forEach((chip) => {
   chip.addEventListener("click", () => {
     document.querySelectorAll(".prompt-chip").forEach((c) => c.classList.toggle("active", c === chip));
     renderOverviewItem(chip.dataset.kb);
+  });
+});
+
+function renderClientSystems(items) {
+  const grid = document.getElementById("client-grid");
+  if (!grid) return;
+  const frag = document.createDocumentFragment();
+  items.forEach((sys, i) => {
+    const card = createEl("article", "project-card" + (sys.liveUrl ? " featured" : ""));
+    card.dataset.group = sys.group;
+    const top = createEl("div", "card-top");
+    top.append(createEl("span", "", `${String(sys.scope).toUpperCase()} / ${String(i + 1).padStart(2, "0")}`));
+    top.append(createEl("span", "card-symbol", sys.liveUrl ? "✳" : "◇"));
+    card.append(top);
+    card.append(createEl("h3", "", sys.name));
+    card.append(createEl("p", "", sys.description));
+
+    const tags = createEl("div", "tag-row");
+    (sys.stack || []).slice(0, 4).forEach((t) => tags.append(createEl("span", "", String(t).toUpperCase())));
+    card.append(tags);
+
+    const links = createEl("div", "card-links");
+    if (sys.liveUrl) {
+      const liveA = createEl("a", "live-pill", "Visit Live Site ↗");
+      liveA.href = sys.liveUrl; liveA.target = "_blank"; liveA.rel = "noreferrer";
+      links.append(liveA);
+      links.append(createEl("span", "priv-pill", sys.visibility === "private" ? "Client / Private Repo" : "Public Platform"));
+    } else {
+      links.append(createEl("span", "priv-pill", "Private System · Verified Build"));
+      links.append(createEl("span", "priv-pill", sys.scope));
+    }
+    card.append(links);
+    frag.append(card);
+  });
+  grid.replaceChildren(frag);
+  applyClientFilter();
+}
+
+function applyClientFilter() {
+  document.querySelectorAll("#client-grid .project-card").forEach((card) => {
+    card.hidden = activeClientGroup !== "all" && card.dataset.group !== activeClientGroup;
+  });
+}
+
+document.querySelectorAll(".cfilter").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    activeClientGroup = btn.dataset.group;
+    document.querySelectorAll(".cfilter").forEach((b) => {
+      const act = b === btn;
+      b.classList.toggle("active", act);
+      b.setAttribute("aria-pressed", String(act));
+    });
+    applyClientFilter();
   });
 });
 
@@ -131,13 +186,6 @@ document.addEventListener("keydown", (event) => {
   selectZone(order[next]);
 });
 
-function createEl(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
-
 function renderProjects(items) {
   const grid = document.getElementById("project-grid");
   const fragment = document.createDocumentFragment();
@@ -176,7 +224,7 @@ function renderProjects(items) {
 
 function applyFilter() {
   const q = searchQuery.trim().toLowerCase();
-  document.querySelectorAll(".project-card").forEach((card) => {
+  document.querySelectorAll("#project-grid .project-card").forEach((card) => {
     const catOk = activeFilter === "all" || card.dataset.category === activeFilter;
     const textOk = !q || (card.dataset.search || card.textContent.toLowerCase()).includes(q);
     card.hidden = !(catOk && textOk);
@@ -222,7 +270,7 @@ searchInput?.addEventListener("input", (e) => {
     searchQuery = "";
     renderProjects(ranked);
     searchQuery = e.target.value || "";
-    document.querySelectorAll(".project-card").forEach((c) => {
+    document.querySelectorAll("#project-grid .project-card").forEach((c) => {
       c.hidden = activeFilter !== "all" && c.dataset.category !== activeFilter;
     });
     searchStatus.textContent = `Transformers.js semantic top matches for "${e.target.value}"`;
@@ -355,13 +403,22 @@ fetch("projects.json", { cache: "no-store" })
   .then((r) => { if (!r.ok) throw new Error("Project registry unavailable"); return r.json(); })
   .then((registry) => {
     if (Array.isArray(registry.knowledgeBase)) knowledgeBase = registry.knowledgeBase;
+    if (Array.isArray(registry.clientAndSelfSystems)) {
+      allClientSystems = registry.clientAndSelfSystems;
+      const cAllBtn = document.querySelector('.cfilter[data-group="all"]');
+      if (cAllBtn) cAllBtn.textContent = `All (${allClientSystems.length})`;
+      renderClientSystems(allClientSystems);
+    }
     if (Array.isArray(registry.projects) && registry.projects.length) {
       allProjects = registry.projects;
+      const totalEl = document.getElementById("stat-total");
       const reposEl = document.getElementById("stat-repos");
       const demosEl = document.getElementById("stat-demos");
       const allBtn = document.querySelector('.filter[data-filter="all"]');
+      const liveDemosCount = allProjects.filter((p) => p.liveUrl).length + allClientSystems.filter((c) => c.liveUrl).length;
+      if (totalEl) totalEl.textContent = String(allProjects.length + allClientSystems.length);
       if (reposEl) reposEl.textContent = String(allProjects.length);
-      if (demosEl) demosEl.textContent = String(allProjects.filter((p) => p.liveUrl).length);
+      if (demosEl) demosEl.textContent = String(liveDemosCount);
       if (allBtn) allBtn.textContent = `All (${allProjects.length})`;
       renderProjects(allProjects);
     }
