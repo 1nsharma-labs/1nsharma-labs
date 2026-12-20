@@ -235,19 +235,6 @@
       "scope": "Self System"
     },
     {
-      "name": "SecureQA Workstation",
-      "group": "self",
-      "visibility": "private",
-      "liveUrl": null,
-      "description": "Windows desktop QA & verification workstation packaged as .msi and .exe installers (mowglai-org).",
-      "stack": [
-        "TypeScript",
-        "Windows .msi",
-        ".exe"
-      ],
-      "scope": "mowglai-org"
-    },
-    {
       "name": "AmitAI CallGuard",
       "group": "self",
       "visibility": "private",
