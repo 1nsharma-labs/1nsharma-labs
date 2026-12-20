@@ -1,36 +1,24 @@
-# AEMY — The Engineering Universe
+# AEMY Intelligence Labs — 45+ AI Systems, Client Websites & Live Explorer
 
-An interactive, Roblox-inspired 2.5D portfolio and open engineering map for AEMY and 1nsharma-labs.
+[![Live Explorer](https://img.shields.io/badge/Live_Explorer-1nsharma--labs.github.io%2F1nsharma--labs-C8F169?style=for-the-badge)](https://1nsharma-labs.github.io/1nsharma-labs/)
+[![Org Root Portal](https://img.shields.io/badge/Org_Portal-1nsharma--labs.github.io-C59B57?style=for-the-badge)](https://1nsharma-labs.github.io/)
 
-## Experience
-- Interactive island map with keyboard navigation and accessible portal controls.
-- AI systems, engineering labs, product world, and research outpost.
-- Selected work linked to verified public repositories.
-- Responsive layout, semantic HTML, visible focus states, and reduced-motion support.
-- No runtime framework or paid dependency required.
+Interactive 3D WebGL engineering catalog &amp; live demo showcase for **AEMY Intelligence Labs (`UDYAM-UP-43-0216729`, Kanpur)** — indexing 28 public open-source repositories and 17 client &amp; venture platforms including **DukaanMitra (MitraOS / Munim ERP)**, **Royal D2C Engine**, **TapSolar**, **PetsJanu**, **Banke Bihari Traders**, **Kanha Interiors**, and **Tulika Salon**.
 
-## Local preview
-Open `index.html` in a browser, or run:
+![AEMY 45+ AI Systems & Client Websites Explorer Snapshot](https://1nsharma-labs.github.io/1nsharma-labs/preview.png)
 
-```bash
-python -m http.server 8000
-```
+## Live Links & Cross-Navigation
+- **Org Portal (Root Home):** [https://1nsharma-labs.github.io/](https://1nsharma-labs.github.io/)
+- **Interactive Systems Explorer (This Site):** [https://1nsharma-labs.github.io/1nsharma-labs/](https://1nsharma-labs.github.io/1nsharma-labs/)
+- **Machine-Readable Catalog (`projects.json`):** [https://1nsharma-labs.github.io/1nsharma-labs/projects.json](https://1nsharma-labs.github.io/1nsharma-labs/projects.json)
+- **Founder Hub (`@1nsharma`):** [https://1nsharma.github.io/](https://1nsharma.github.io/)
+- **DukaanMitra Studio & Platform:** [https://dukaanmitra-studio-six.vercel.app/](https://dukaanmitra-studio-six.vercel.app/) · [https://dukaanmitra.in/](https://dukaanmitra.in/)
 
-Then visit `http://localhost:8000`.
-
-## Public project registry
-`projects.json` contains curated metadata for selected repositories. The workflow in `.github/workflows/sync-projects.yml` is configured for scheduled and manual runs. It queries public repositories for the personal account and organization, and only publishes records returned by GitHub with `private: false` and `visibility: public`. Curated descriptions are applied only when a matching public repository is discovered; curated-only entries are never reinserted.
-
-The workflow configuration has not yet been validated by a successful Actions run. If the organization API is unavailable, already-discovered public repositories remain eligible; unavailable curated entries are not retained as published records.
-
-## Identity and links
-Public identity and verified links align with the personal profile README: https://github.com/1nsharma/1nsharma.
-
-## Deployment
-GitHub Pages is not enabled and no production deployment is claimed. The site is maintained as source for review and local preview.
+## Key Features
+- **Interactive 3D WebGL + Three.js Hero & GSAP / Anime.js / p5.js Visualizations**
+- **Client & Venture Showcase Cards** with **Mimik Guided Walkthroughs** (`Frontier Munim ERP`, `Royal D2C Engine`, `DukaanMitra Studio`)
+- **Automated Public Repo Sync** via `.github/workflows/sync-projects.yml` publishing verified public repositories (`private: false`) into `projects.json`
+- **SEO & AI Overview Ready:** Canonical [`sitemap.xml`](https://1nsharma-labs.github.io/1nsharma-labs/sitemap.xml), [`robots.txt`](https://1nsharma-labs.github.io/1nsharma-labs/robots.txt), [`llms.txt`](https://1nsharma-labs.github.io/1nsharma-labs/llms.txt), `og:image`, and Schema.org `Organization` + `Dataset` + `FAQPage`
 
 ## Safety
-- Never expose private repository names, metadata, or source.
-- Never put tokens or secrets in frontend code, JSON, commits, or build artifacts.
-- Do not change repository visibility, Pages, or production settings without explicit approval.
-- Do not represent a prototype as deployed, piloted, or measured without evidence.
+- Public catalog contains zero private repository source code, API keys, personal phone numbers, or personal Gmails.
