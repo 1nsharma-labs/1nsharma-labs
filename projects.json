@@ -89,6 +89,22 @@
   ],
   "clientAndSelfSystems": [
     {
+      "name": "Royal D2C Engine (Multi-Brand Storefront)",
+      "category": "client",
+      "stack": "PWA · Supabase/Upstash · Shiprocket · MCP",
+      "summary": "Multi-brand D2C commerce engine with brand-separated catalogs, courier connectors & native MCP server (1nsharma/royal-d2c-engine).",
+      "repo": "https://github.com/1nsharma/royal-d2c-engine",
+      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/previews/royal-d2c.html"
+    },
+    {
+      "name": "Frontier — DukaanMitra Munim Jewellery ERP",
+      "category": "dukaanmitra",
+      "stack": "React · TypeScript · GST · Double-Entry",
+      "summary": "Multi-tenant Jewellery ERP, GST billing, Girvi loan ledger, and live 24K/22K/18K gold & silver rate storefront (1nsharma/frontier).",
+      "repo": "https://github.com/1nsharma/frontier",
+      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/previews/munim-erp.html"
+    },
+    {
       "name": "Banke Bihari Traders",
       "group": "client",
       "visibility": "private",
@@ -198,7 +214,7 @@
       "name": "TapSolar / SolarHub & SolarWallet",
       "group": "self",
       "visibility": "private",
-      "liveUrl": null,
+      "liveUrl": "https://dukaanmitra-studio-six.vercel.app/previews/tap-solar.html",
       "description": "Rooftop solar marketplace, PM Surya Ghar Yojana workflows, vendor Android APK, Express API, and P2P solar credit wallet.",
       "stack": [
         "TypeScript",
