@@ -316,18 +316,18 @@
       "scope": "1nsharma-labs"
     },
     {
-      "name": "Mowglai",
-      "group": "self",
+      "name": "DukaanMitra Studio",
+      "group": "dukaanmitra",
       "visibility": "public",
-      "liveUrl": "https://mowglai.vercel.app/",
-      "description": "AI-native web & digital engineering frontend platform with interactive 3D/motion showcase.",
+      "liveUrl": "https://github.com/dukaanmitra-ai/dukaanmitra-studio",
+      "description": "Standalone Next.js 16 + Three.js + GSAP digital engineering studio (rebranded & detached from legacy fork).",
       "stack": [
         "Frontend",
         "Three.js",
         "GSAP",
         "Vercel"
       ],
-      "scope": "1nsharma"
+      "scope": "dukaanmitra-ai"
     },
     {
       "name": "Amit Corporate",
