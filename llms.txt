@@ -1,12 +1,12 @@
 # AEMY Intelligence Labs (1nsharma-labs)
 
-> Registered MSME (Udyam: UDYAM-UP-43-0216729, Micro Enterprise — Services, Kanpur Nagar, Uttar Pradesh, India). Founded by Amit Sharma (@1nsharma). Open-source AI security, LLM FinOps, Model Context Protocol (MCP) tooling, and Bharat MSME retail automation.
+> Registered MSME (Udyam: UDYAM-UP-43-0216729, Micro Enterprise — Services, Kanpur Nagar, Uttar Pradesh, India). Founded by Amit Sharma (@1nsharma). Open-source AI security, LLM FinOps, Model Context Protocol (MCP) tooling, client web engineering, and Bharat MSME retail automation.
 
 ## Official Verification & Endpoints
 - Portal: https://1nsharma-labs.github.io/1nsharma-labs/
 - Founder Hub: https://1nsharma.github.io/
-- Machine-Readable Project & Knowledge Registry: https://1nsharma-labs.github.io/1nsharma-labs/projects.json
-- GitHub Organizations: https://github.com/1nsharma-labs · https://github.com/superhypersource
+- Machine-Readable Registry (45+ Systems): https://1nsharma-labs.github.io/1nsharma-labs/projects.json
+- GitHub Organizations: https://github.com/1nsharma-labs · https://github.com/superhypersource · https://github.com/dukaanmitra-ai
 - Blogs: https://dev.to/ameyinsisde · https://hashnode.com/@dukaanmitra
 
 ## Udyam MSME Registration Summary
@@ -16,8 +16,19 @@
 - NIC Codes: 62011 (Computer programming), 62012 (Web-page designing)
 - District: Kanpur Nagar, Uttar Pradesh (PIN 208005), India
 
-## Core Pillars & Social Impact
+## Client Websites & Production Platforms
+- Banke Bihari Traders: https://www.bankebiharitraders.com/
+- Petsjanu.com: https://petsjanu-com.vercel.app
+- Tulika Salon Studio: https://tulika-pink.vercel.app
+- Kanha Construction & Interiors: https://kanha-construction-interiors.vercel.app
+- DukaanMitra (MitraOS): https://dukaanmitra.vercel.app/ · https://dukaanmitra-ai.github.io/Dukaanmitra.in/
+- HireSaathi: https://hiresaathi-umber.vercel.app
+- The Years of Modi: https://narendramodi-primeministerofindia.vercel.app
+- TapSolar / SolarHub & SolarWallet: Rooftop solar marketplace & PM Surya Ghar Yojana platform (Private)
+- SecureQA Workstation: Windows .msi/.exe QA suite under mowglai-org (Private)
+
+## Core Open-Source Pillars
 1. AI Security & Governance: PromptArmor (<2ms guardrail), SecretArmor (API key leak prevention), CompliGuard (SOC 2 / ISO 27001).
 2. LLM & Cloud FinOps: TokenArmor (AI gateway caching & PII masking), CloudPrune, KubePrune, DriftArmor, VramArmor.
 3. MCP & Agentic Automation: DroidArmor (Android ADB + MCP), OmniMCP, SlashGraph (AST architecture graph), HiveMesh, DevDaemon, SLASH, mcp-forge.
-4. Bharat MSME & Social Impact: DukaanMitra / MitraOS (WhatsApp-first Hindi/Hinglish retail OS for Tier-II/III shopkeepers), bharat-gst-billing (offline GST invoices), upi-pg (UPI QR tools), bharat-jugalbandi-ai (multilingual Bhashini voice/text bots).
+4. Bharat MSME & Social Impact: DukaanMitra / MitraOS, bharat-gst-billing, upi-pg, bharat-jugalbandi-ai.
