@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:50:19.529Z",
+  "generatedAt": "2026-12-21T21:07:46.131Z",
   "source": "GitHub public repository API + curated founder profile metadata",
   "projects": [
     {
@@ -284,30 +284,6 @@
       "archived": false
     },
     {
-      "name": "driftarmor",
-      "fullName": "1nsharma-labs/driftarmor",
-      "visibility": "public",
-      "url": "https://github.com/1nsharma-labs/driftarmor",
-      "liveUrl": "https://1nsharma-labs.github.io/driftarmor/",
-      "category": "research",
-      "pillar": "FinOps & Cost Armor",
-      "featured": false,
-      "description": "The Open-Source Terraform Drift Detector & Cloud Cost Firewall",
-      "language": "JavaScript",
-      "license": "Open Source",
-      "stars": 1,
-      "scope": "organization",
-      "topics": [
-        "aws",
-        "cloud-cost",
-        "devops",
-        "drift-detection"
-      ],
-      "isFork": false,
-      "updatedAt": "2026-11-22T21:37:37Z",
-      "archived": false
-    },
-    {
       "name": "compliguard",
       "fullName": "1nsharma-labs/compliguard",
       "visibility": "public",
@@ -326,6 +302,30 @@
         "devsecops",
         "hipaa",
         "iso27001"
+      ],
+      "isFork": false,
+      "updatedAt": "2026-11-22T21:37:37Z",
+      "archived": false
+    },
+    {
+      "name": "driftarmor",
+      "fullName": "1nsharma-labs/driftarmor",
+      "visibility": "public",
+      "url": "https://github.com/1nsharma-labs/driftarmor",
+      "liveUrl": "https://1nsharma-labs.github.io/driftarmor/",
+      "category": "research",
+      "pillar": "FinOps & Cost Armor",
+      "featured": false,
+      "description": "The Open-Source Terraform Drift Detector & Cloud Cost Firewall",
+      "language": "JavaScript",
+      "license": "Open Source",
+      "stars": 1,
+      "scope": "organization",
+      "topics": [
+        "aws",
+        "cloud-cost",
+        "devops",
+        "drift-detection"
       ],
       "isFork": false,
       "updatedAt": "2026-11-22T21:37:37Z",
@@ -404,6 +404,19 @@
       "archived": false
     },
     {
+      "name": "shs-template-test",
+      "fullName": "1nsharma/shs-template-test",
+      "url": "https://github.com/1nsharma/shs-template-test",
+      "category": "engineering",
+      "featured": false,
+      "description": "SuperHyperStore template smoke test",
+      "language": null,
+      "stars": 0,
+      "updatedAt": "2026-12-21T19:30:07Z",
+      "archived": false,
+      "scope": "personal"
+    },
+    {
       "name": "mowgali",
       "fullName": "1nsharma/mowgali",
       "url": "https://github.com/1nsharma/mowgali",
@@ -478,6 +491,19 @@
       "isFork": false,
       "updatedAt": "2026-12-07T02:27:25Z",
       "archived": false
+    },
+    {
+      "name": "stitchos-pocket",
+      "fullName": "1nsharma-labs/stitchos-pocket",
+      "url": "https://github.com/1nsharma-labs/stitchos-pocket",
+      "category": "engineering",
+      "featured": false,
+      "description": "Declarative multi-repo Android shell blueprint (in.superhyper.stitchos) with SPDX license gating, secret scanning, and curated 2026 permissive AI/utility seed catalog.",
+      "language": "JavaScript",
+      "stars": 0,
+      "updatedAt": "2026-12-21T12:47:44Z",
+      "archived": false,
+      "scope": "organization"
     },
     {
       "name": "1nsharma-labs.github.io",
